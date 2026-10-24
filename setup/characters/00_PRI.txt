@@ -15,6 +15,7 @@
 		add_trait="honest"
 		add_trait="founder"
 		add_trait="orator"
+		add_trait="one_eyed"
 		add_trait="humble"
 		add_gold=300
 		add_popularity=90
