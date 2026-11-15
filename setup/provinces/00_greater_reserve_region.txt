@@ -97,7 +97,7 @@
 2956={ #Logan
 	terrain="forest"
 	culture="buckeye"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="glass"
 	civilization_value=24
 	barbarian_power=0
@@ -315,7 +315,7 @@
 6585={ #Columbus
 	terrain="farmland"
 	culture="buckeye"
-	religion="galvanist"
+	religion="promethean"
 	trade_goods="iron"
 	civilization_value=36
 	barbarian_power=0
@@ -349,7 +349,7 @@
 6586={ #Lancaster
 	terrain="forest"
 	culture="buckeye"
-	religion="hearthtender"
+	religion="promethean"
 	trade_goods="woad"
 	civilization_value=24
 	barbarian_power=0
@@ -511,7 +511,7 @@
 7840={ #Marietta
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="cattle"
 	civilization_value=24
 	barbarian_power=0
@@ -527,7 +527,7 @@
 8611={ #Uhrichsville
 	terrain="hills"
 	culture="yinzic"
-	religion="hearthtender"
+	religion="sustainablist"
 	trade_goods="maple"
 	civilization_value=24
 	barbarian_power=0
@@ -543,7 +543,7 @@
 8612={ #New Martinsville
 	terrain="hills"
 	culture="yinzic"
-	religion="hearthtender"
+	religion="sustainablist"
 	trade_goods="vegetables"
 	civilization_value=24
 	barbarian_power=0
@@ -559,7 +559,7 @@
 8613={ #Caldwell
 	terrain="hills"
 	culture="yinzic"
-	religion="hearthtender"
+	religion="sustainablist"
 	trade_goods="horses"
 	civilization_value=24
 	barbarian_power=0
@@ -575,7 +575,7 @@
 8614={ #Martins Ferry
 	terrain="hills"
 	culture="yinzic"
-	religion="hearthtender"
+	religion="sustainablist"
 	trade_goods="clay"
 	civilization_value=24
 	barbarian_power=0
@@ -591,7 +591,7 @@
 8615={ #Duncan Falls
 	terrain="hills"
 	culture="yinzic"
-	religion="hearthtender"
+	religion="sustainablist"
 	trade_goods="maple"
 	civilization_value=24
 	barbarian_power=0
@@ -607,7 +607,7 @@
 8616={ #Cambridge
 	terrain="hills"
 	culture="yinzic"
-	religion="hearthtender"
+	religion="sustainablist"
 	trade_goods="bodark"
 	civilization_value=24
 	barbarian_power=0
@@ -706,7 +706,7 @@
 8969={ #London
 	terrain="plains"
 	culture="buckeye"
-	religion="galvanist"
+	religion="promethean"
 	trade_goods="bodark"
 	civilization_value=24
 	barbarian_power=0

@@ -357,9 +357,8 @@ country = {
 				5271 7495 7496 7497 7498 8966 5273 3464
 				8743 8742 8744 6630 6629 6631 11658 6632 5274 5272
 				2954 2955 3462 11643 3463 6584 11657 3465 11642
-				9170 3348
-				8613 8615 8616 8611 793 8614 8612
-				1522 1521 1523 8971 9169 9171 9168 5311
+				793
+				1522 1521 1523 9169 9168 5311
 			}
 		}
 		ALG = { #Alleghenia
@@ -625,6 +624,7 @@ country = {
 				270 6587 6589 6588 4432 4431 4433
 				3762 3763 11645 3760 3761 181 184 185
 				180 183 5697 5696 5698 11640 3350 11638
+				3348 
 			}
 		}
 
@@ -1221,7 +1221,7 @@ country = {
 			}
 
 			own_control_core = {
-				416 414 11636 415 2402
+				416 414 11636 415 2402 2404
 			}
 		}
 
@@ -2056,11 +2056,11 @@ country = {
 			}
 
 			own_control_core = {
-				4276 4273 4274 8970 4275
+				4276 4273 4274 8970 4275 9170 9171
 			}
 		}
 		WHY = { #Wheeling
-			government = tribal_federation
+			government = tribal_kingdom
 			primary_culture = yinzic
 			religion = sustainablist
 			capital = 2005
@@ -2620,7 +2620,7 @@ country = {
 				7767 6125 6124 3446 3447 7764 2383 7765 5294
 			}
 		}
-		CHS = { #Charleston 
+		CHS = { #Kanawha
 			government = tribal_kingdom
 			primary_culture = appalachian
 			religion = omenteller
@@ -3360,7 +3360,7 @@ country = {
 		CLM = { #Columbus
 			government = despotic_monarchy
 			primary_culture = buckeye
-			religion = galvanist
+			religion = promethean
 			capital = 6585
 
 			technology={
@@ -3371,7 +3371,7 @@ country = {
 			}
 
 			own_control_core = {
-				6585 6583 6586 8969 2406 2405 2404 
+				6585 6583 6586 8969 2406 2405 8971 
 			}
 		}
 		WPC = { #Waupaca
@@ -6506,6 +6506,23 @@ country = {
 
 			own_control_core = {
 				482 6167 6168
+			}
+		}
+		MFR = { #Martins Ferry
+			government = tribal_kingdom
+			primary_culture = yinzic
+			religion = sustainablist
+			capital = 8614
+
+			technology={
+				military_tech={ level=1 progress=0 }
+				civic_tech={ level=1 progress=0 }
+				religious_tech= { level=1 progress=0  }
+				oratory_tech= { level=1 progress =0 }
+			}
+
+			own_control_core = {
+				8614 8611 8616 8615 8613 8612 8614
 			}
 		}
 	}

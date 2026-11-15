@@ -153,6 +153,7 @@ HCK = "setup/countries/midwest/ho_chunk.txt"
 MCB = "setup/countries/midwest/macomb.txt"
 MNR = "setup/countries/midwest/monroe.txt"
 BSK = "setup/countries/midwest/arnold.txt"
+MFR = "setup/countries/midwest/martins_ferry.txt"
 
 #Great Plains
 NDK = "setup/countries/great_plains/north_dakota.txt"

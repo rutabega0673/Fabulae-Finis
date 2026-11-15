@@ -1,7 +1,7 @@
 ﻿320={ #Harrisburg
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="cattle"
 	civilization_value=8
 	barbarian_power=0
@@ -286,7 +286,7 @@
 4046={ #Mount Vernon
 	terrain="plains"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="wood"
 	civilization_value=8
 	barbarian_power=0
@@ -299,7 +299,7 @@
 4048={ #Centralia
 	terrain="farmland"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="horses"
 	civilization_value=10
 	barbarian_power=0
@@ -318,7 +318,7 @@
 4049={ #Salem
 	terrain="plains"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="grain"
 	civilization_value=9
 	barbarian_power=0
@@ -331,7 +331,7 @@
 4050={ #West Frankfort
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="bodark"
 	civilization_value=8
 	barbarian_power=0
@@ -472,7 +472,7 @@
 5126={ #Fairfield
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="stone"
 	civilization_value=12
 	barbarian_power=0
@@ -488,7 +488,7 @@
 5127={ #Carmi
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="cattle"
 	civilization_value=12
 	barbarian_power=0
@@ -501,7 +501,7 @@
 5128={ #Olney
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="grain"
 	civilization_value=10
 	barbarian_power=0
@@ -649,7 +649,7 @@
 	}
 }
 
-6431={ #Belleville
+6431={ #Cahokia
 	terrain="farmland"
 	culture="gatewayan"
 	religion="missisippian"
@@ -696,7 +696,7 @@
 6432={ #Pinckneyville
 	terrain="plains"
 	culture="gatewayan"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="honey"
 	civilization_value=8
 	barbarian_power=0
@@ -1037,7 +1037,7 @@
 11649={ #Vandalia
 	terrain="plains"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="maple"
 	civilization_value=8
 	barbarian_power=0

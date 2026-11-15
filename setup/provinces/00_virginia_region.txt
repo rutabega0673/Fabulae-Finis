@@ -56,7 +56,7 @@
 1063={ #Augusta
 	terrain="hills"
 	culture="appalachian"
-	religion="americanist"
+	religion="omenteller"
 	trade_goods="wild_game"
 	civilization_value=22
 	barbarian_power=0
@@ -785,7 +785,7 @@
 6435={ #Harrisonburg
 	terrain="mountain"
 	culture="appalachian"
-	religion="americanist"
+	religion="omenteller"
 	trade_goods="wood"
 	civilization_value=23
 	barbarian_power=0
@@ -809,7 +809,7 @@
 6436={ #Strasburg
 	terrain="mountain"
 	culture="appalachian"
-	religion="americanist"
+	religion="omenteller"
 	trade_goods="precious_metals"
 	civilization_value=24
 	barbarian_power=0
@@ -865,7 +865,7 @@
 6524={ #Staunton
 	terrain="mountain"
 	culture="appalachian"
-	religion="americanist"
+	religion="omenteller"
 	trade_goods="wood"
 	civilization_value=24
 	barbarian_power=0

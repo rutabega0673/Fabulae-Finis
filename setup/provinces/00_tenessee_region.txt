@@ -214,7 +214,7 @@
 1850={ #Jasper
 	terrain="mountain"
 	culture="appalachian"
-	religion="revelationist"
+	religion="omenteller"
 	trade_goods="vegetables"
 	civilization_value=10
 	barbarian_power=0
@@ -227,7 +227,7 @@
 1851={ #Chattanooga
 	terrain="mountain"
 	culture="appalachian"
-	religion="revelationist"
+	religion="omenteller"
 	trade_goods="stone"
 	civilization_value=10
 	barbarian_power=0
@@ -240,7 +240,7 @@
 1852={ #Crossville
 	terrain="mountain"
 	culture="appalachian"
-	religion="revelationist"
+	religion="omenteller"
 	trade_goods="bodark"
 	civilization_value=10
 	barbarian_power=0

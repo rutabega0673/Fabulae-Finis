@@ -1,7 +1,7 @@
 ﻿180={ #Seymour
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="bodark"
 	civilization_value=23
 	barbarian_power=0
@@ -17,7 +17,7 @@
 181={ #Salem
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="wood"
 	civilization_value=23
 	barbarian_power=0
@@ -33,7 +33,7 @@
 183={ #Jeffersonville
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="glass"
 	civilization_value=23
 	barbarian_power=0
@@ -49,7 +49,7 @@
 184={ #Bedford
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="wood"
 	civilization_value=23
 	barbarian_power=0
@@ -65,7 +65,7 @@
 185={ #New Albany
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="fruits"
 	civilization_value=23
 	barbarian_power=0
@@ -97,7 +97,7 @@
 414={ #Oxford
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="earthware"
 	civilization_value=28
 	barbarian_power=0
@@ -113,7 +113,7 @@
 415={ #Hamilton
 	terrain="farmland"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="honey"
 	civilization_value=28
 	barbarian_power=0
@@ -172,7 +172,7 @@
 2402={ #Georgetown
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="tubers"
 	civilization_value=28
 	barbarian_power=0
@@ -188,7 +188,7 @@
 2403={ #Portsmouth
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="earthware"
 	civilization_value=15
 	barbarian_power=0
@@ -204,7 +204,7 @@
 2404={ #Wilmington
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="tubers"
 	civilization_value=24
 	barbarian_power=0
@@ -220,7 +220,7 @@
 2405={ #Chillicothe
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="cattle"
 	civilization_value=24
 	barbarian_power=0
@@ -236,7 +236,7 @@
 2406={ #Washington Court House
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="promethean"
 	trade_goods="beer"
 	civilization_value=24
 	barbarian_power=0
@@ -268,7 +268,7 @@
 3350={ #Richmond
 	terrain="plains"
 	culture="buckeye"
-	religion="promethean"
+	religion="revelationist"
 	trade_goods="cattle"
 	civilization_value=23
 	barbarian_power=0
@@ -284,7 +284,7 @@
 3760={ #Tell City
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="base_metals"
 	civilization_value=23
 	barbarian_power=0
@@ -300,7 +300,7 @@
 3761={ #Jasper
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="stone"
 	civilization_value=23
 	barbarian_power=0
@@ -316,7 +316,7 @@
 3762={ #Evansville
 	terrain="farmland"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="maple"
 	civilization_value=23
 	barbarian_power=0
@@ -336,7 +336,7 @@
 3763={ #Princeton
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="base_metals"
 	civilization_value=23
 	barbarian_power=0
@@ -352,7 +352,7 @@
 4273={ #Eaton
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="tubers"
 	civilization_value=24
 	barbarian_power=0
@@ -368,7 +368,7 @@
 4274={ #Xenia
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="maple"
 	civilization_value=24
 	barbarian_power=0
@@ -384,7 +384,7 @@
 4276={ #Dayton
 	terrain="farmland"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="base_metals"
 	civilization_value=24
 	barbarian_power=0
@@ -400,7 +400,7 @@
 4431={ #Ellettsville
 	terrain="plains"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="maple"
 	civilization_value=23
 	barbarian_power=0
@@ -416,7 +416,7 @@
 4432={ #Linton
 	terrain="plains"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="clay"
 	civilization_value=23
 	barbarian_power=0
@@ -432,7 +432,7 @@
 4433={ #Vincennes
 	terrain="plains"
 	culture="paw_paw"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="hemp"
 	civilization_value=23
 	barbarian_power=0
@@ -496,7 +496,7 @@
 5696={ #Rising Sun
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="vegetables"
 	civilization_value=23
 	barbarian_power=0
@@ -512,7 +512,7 @@
 5697={ #Columbus
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="iron"
 	civilization_value=23
 	barbarian_power=0
@@ -528,7 +528,7 @@
 5698={ #Greensburg
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="horses"
 	civilization_value=23
 	barbarian_power=0
@@ -608,7 +608,7 @@
 6759={ #Bloomington
 	terrain="plains"
 	culture="hoosier"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="fur"
 	civilization_value=23
 	barbarian_power=0
@@ -710,7 +710,7 @@
 7838={ #Point Pleasant
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="maple"
 	civilization_value=15
 	barbarian_power=0
@@ -726,7 +726,7 @@
 7839={ #Athens
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="maize"
 	civilization_value=15
 	barbarian_power=0
@@ -742,7 +742,7 @@
 9549={ #Wheelersburg
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="clay"
 	civilization_value=16
 	barbarian_power=0
@@ -761,7 +761,7 @@
 9550={ #Jackson
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="tubers"
 	civilization_value=15
 	barbarian_power=0
@@ -777,7 +777,7 @@
 9551={ #Lesage
 	terrain="forest"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="vegetables"
 	civilization_value=15
 	barbarian_power=0
@@ -793,7 +793,7 @@
 11636={ #Goshen
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="cattle"
 	civilization_value=28
 	barbarian_power=0
@@ -809,7 +809,7 @@
 11638={ #Connersville
 	terrain="plains"
 	culture="buckeye"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="leather"
 	civilization_value=23
 	barbarian_power=0
@@ -841,7 +841,7 @@
 11640={ #New Castle
 	terrain="plains"
 	culture="buckeye"
-	religion="promethean"
+	religion="revelationist"
 	trade_goods="maize"
 	civilization_value=23
 	barbarian_power=0
@@ -873,7 +873,7 @@
 11645={ #Boonville
 	terrain="plains"
 	culture="butternutter"
-	religion="hearthtender"
+	religion="revelationist"
 	trade_goods="base_metals"
 	civilization_value=23
 	barbarian_power=0
