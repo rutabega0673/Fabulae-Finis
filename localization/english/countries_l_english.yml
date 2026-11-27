@@ -378,8 +378,8 @@
  YEW_ADJ:0 "Yellowstoner"
  RHH:0 "Rolling Hills"
  RHH_ADJ:0 "Crow"
- LND:0 "Langdon"
- LND_ADJ:0 "Langdonian"
+ LND:0 "Assiniboia"
+ LND_ADJ:0 "Assiniboian"
  GND:0 "Grand Forks"
  GND_ADJ:0 "Norsk"
  SVK:0 "Roseau"
@@ -814,6 +814,10 @@
  UPT_ADJ:0 "Upper Coaster"
  ETH:0 "Esterhazy"
  ETH_ADJ:0 "Esterhazyan"
+ WHT:0 "Winnipegosis"
+ WHT_ADJ:0 "Winnipegosian"
+ BND:0 "Brandon"
+ BND_ADJ:0 "Brandonite"
 
 # Gaelic #
  AUTINI:0 "Autinia"

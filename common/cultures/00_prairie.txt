@@ -44,6 +44,329 @@
 		bandarikjamenn = {} #Icelandic Americans
 		svenskamerikaner = {} #Swedish Americans (Rutabega larpfest)
 		norskamerikanere = {} #Norwegian Americans
+		manitobain = { #French Speaking Manitobans (not Metis)
+			male_names = {
+				Ad_e_act_lard Adolphe Adrien Aim_e_act_ Alain Albert Alcide Alden Alfred Alton Andr_e_act_ Arthur Augustule Aur_e_grv_le Azaire
+				Baptiste Baxter Beno_i_hat_t Bernard Borrom_e_act_e Brent Bruce
+				Camille Carter Charles Christophe Claude Conrad Cyrille
+				Damien Daniel David Denis Donat Doric
+				E_act_mery E_act_rik E_act_variste Edmond Edward Edwin Elliott Ernest Eug_e_grv_ne
+				F_e_act_lix Firmin Fran_c_ced_ois Fr_e_act_d_e_act_ric
+				G_e_act_d_e_act_on G_e_act_rald G_e_act_rard Ga_e_act_tan Gaspard Gaston Geoffroy Georges Gilbert Gilles Gr_e_act_goire Guillaume Gustave Guy
+				Hector Henri Hippolyte Honor_e_act_ Horace Hubert Hughes
+				Isa_i_uml_e Isidore
+				Jacques Jean Jean-Baptiste Jean-Claude Jean-Fran_c_ced_ois Jean-Guy Jean-Jacques Jean-Louis Jean-Luc Jean-Marc Jean-Marie Jean-Paul Jean-Philippe Jean-Pierre Jean-Ren_e_act_ Jean-Serge Jean-Thomas Jean-Yves Jo_e_uml_l Joseph Julien Justin
+				L_e_act_o L_e_act_on-Calixte L_e_act_vite Laurent Leonce Lionel Lloyd Lorne Louis Louis-Hippolyte Louis-Philippe Louis-Pierre Luc Lysandre
+				M_e_act_d_e_act_ric Magloire Marc Marc-Andr_e_act_ Marcel Martin Maurice Mauril Maxime Michel
+				Napol_e_act_on Neil Nicolas No_e_uml_l Norbert Normand
+				Octave Odo Olivier Omer On_e_act_sime Ovila Ozias
+				Pascal Patrick Paul Paul-Andr_e_act_ Paul-E_act_mile Pierre Phil_e_act_mon Philibert Philippe
+				R_e_act_ginald R_e_act_mi Ren_e_act_ Raymond Raynald Renaud Rh_e_act_al Rh_e_act_ault Richard Robert Roch Roger Roland Rom_e_act_o Rosaire Ryan
+				S_e_act_bastien S_e_act_guin Samuel Saxton Serge Simon St_e_act_phane Sylvain
+				Th_e_act_ophile Thomas Troy Tybalt
+				Vernon Victor Vincent
+				Wilfrid
+				Yannick Yves Yvon
+				Zotique
+		}
+		female_names = {
+			Ad_e_grv_le Alanis Alma Amanda Anabelle Andr_e_act_anne Andrea Ang_e_grv_le Anne Anne-Marie Annette Antoinette Avril Azilda
+			B_e_act_reng_e_grv_re Bernadette Blanche Brigitte
+			C_e_act_cile C_e_act_line Caroline Catherine Chantal Charlotte Cheryl Chlo_e_act_ Christianne Christine Claire Claudette Claudine Colette
+			Danielle Denise Desneiges Diane Dominique
+			E_act_douilda E_act_l_e_act_onore E_act_milda E_act_milie Edith Elaine Ernestine Eug_e_act_nie
+			F_e_act_licia Flore Florence France Fran_c_ced_oise
+			Gabrielle Genevi_e_grv_ve Germaine Gertrude Ginette Gis_e_grv_le Grace
+			H_e_act_l_e_grv_ne Huguette
+			Ir_e_grv_ne Isabelle
+			Jacqueline Janice Jeanette Jeanine Jeanne Jos_e_act_e Jos_e_act_phine Josianne Julie Juliette Justine
+			Karine Kim
+			L_e_act_opoldine Laurence Laurette Lillianne Lola Louise Lucie Ludivine Lyse Lysette
+			Madeleine Manon Marguerite Marie Marie-Claude Marie-E_grv_ve Marie-France Marie-Jos_e_act_e Marie-Pier Marie-Reine Mariette Martine Mathilde Maude Micheline Michelle Moire Monique Myl_e_grv_ne
+			Nancy Natasha Nicole
+			Odette Olympe Or_e_act_lie
+			Patricia Pauline Phoebe Pierrette
+			Rachel Ren_e_act_e Rose Rose-Marie Rotrude
+			Sarah Shelley Simone Sonia Sophie St_e_act_phanie Suzanne Sylvie
+			Th_e_act_r_e_grv_se Tr_e_act_va
+			Ursule
+			V_e_act_ronic Vanessa Viola Virginie
+			Yvonne
+			Zo_e_act_
+		}
+		family = { #Francontarien
+				Aubut.Aubut.Aubut.Aubut
+				Aug_e_act_
+				Ault
+				Aymar
+				Ayotte
+				B_e_act_dard
+				B_e_act_lair
+				B_e_act_langer
+				B_e_act_lisle
+				B_e_act_rub_e_act_
+				B_e_act_zaire
+				Bailloquet
+				Beanish
+				Beaulne
+				Belcourt
+				Beno_i_hat_t
+				Berthiaume
+				Bisaillon
+				Bisson
+				Blais
+				Bock
+				Boissoneau
+				Boisvert
+				Bonin
+				Boucher
+				Boudreau
+				Bourcier
+				Bourgeault
+				Bourgouin
+				Bourr_e_act_
+				Bouvrette
+				Br_u_hat_l_e_act_
+				Brenot
+				Briand
+				Brisson
+				Brochu
+				Bromilow
+				Brousseau
+				Brown
+				Cadieux
+				Campeau
+				Caron
+				Carri_e_grv_re
+				Carscallen
+				Castonguay
+				Cerisano
+				Ch_e_act_nier
+				Chantelois
+				Charette
+				Charron
+				Chartrand
+				Chevrefils
+				Cl_e_act_roux
+				Cloutier
+				Collard
+				Constantineau
+				Corbeil
+				Courchesne
+				Cournoyer
+				Courtemanche
+				Courville
+				Credger
+				Cybulski
+				Dallaire
+				Dalp_e_act_
+				Damphousse
+				Daoust
+				Deburger
+				Deluce
+				Demers
+				Deschatelets
+				Desgranges
+				Desgroseillers
+				Desjardins
+				Desmarais
+				Despatie
+				Despres
+				Desrochers
+				Dicaire
+				Dickson
+				Dignard
+				Dionne
+				Dombroskie
+				Dorais
+				Dorval
+				Doyon
+				Drouin
+				Dub_e_act_
+				Dubreuil
+				Duhaime
+				Dupuis
+				Dutrisac
+				E_act_thier
+				Falardeau
+				Faucon
+				Filiatrault
+				Filion
+				Firlotte
+				Fortin
+				Foubert
+				G_e_act_linas
+				Gagn_e_act_
+				Gagnier
+				Gainsford
+				Galipeau
+				Gaudreault
+				Gauthier
+				Germain
+				Gervais
+				Giroux
+				Gobeil
+				Godbout
+				Godin
+				Grainger
+				Grandma_i_hat_tre
+				Granthien
+				Gratton
+				Gravelle
+				Gris_e_act_
+				Groulx
+				Guibord
+				Guichon
+				Guillemette
+				H_e_act_bert
+				Hartley
+				Helmer
+				Hudder
+				Hurtubise
+				Iwachniuk
+				Janveau
+				Julien
+				L_e_act_pine
+				L_e_act_tourneau
+				L_e_act_veill_e_act_
+				L_pst_E_act_cuyer
+				L_pst_E_act_riger
+				LaBelle
+				Labr_e_grv_che
+				Lacarte
+				Lacelle
+				LaCroix
+				Lad_e_act_route
+				Lafarge
+				Lafleur
+				Lafond
+				Lafontaine
+				Laforest
+				Lafortune
+				Laframboise
+				Lafrance
+				Lafreni_e_grv_re
+				Lagac_e_act_
+				Lalibert_e_act_
+				Lalonde
+				Lamadeleine
+				Lamothe
+				Langlois
+				Lapierre
+				Lapointe
+				Laprairie
+				Larivi_e_grv_re
+				LaRose
+				Larondeau
+				Laurin
+				Lavigne
+				Leclair
+				Leduc
+				Lefaive
+				Lefebvre
+				Lefran_c_ced_ois
+				Leli_e_grv_vre
+				Lemieux
+				Levac
+				Limoges
+				Lorrain
+				Mageau
+				Malouin
+				Marceau
+				Marchand
+				Marchildon
+				Marcoux
+				Marinier
+				Martin
+				Mayer
+				Meilleur
+				Meloche
+				Merpaw
+				Michaud
+				Monestime
+				Montferrand
+				Montreuil
+				Montsion
+				Morel
+				Morin
+				Morissette
+				N_e_act_lisse
+				Nadeau
+				Nadon
+				Naveau
+				Nevin
+				Ouellette
+				P_e_act_loquin
+				Pageau
+				Paiement
+				Palangio
+				Paquette
+				Par_e_act_
+				Parent
+				Paris_e_act_
+				Payer
+				Perreault
+				Picard
+				Pich_e_act_
+				Pilette
+				Pilon
+				Pincivero
+				Pinel
+				Pitre
+				Plouffe
+				Plourde
+				Poirier
+				Poliquin
+				Pommainville
+				Portelance
+				Poulin
+				Pouliot
+				Pr_e_act_vost
+				Presseault
+				Proulx
+				R_e_act_gnier
+				Racicot
+				Renaud
+				Restoule
+				Ricard
+				Richer
+				Robitaille
+				Rochefort
+				Routhier
+				Roy
+				S_e_act_n_e_act_cal
+				Sauriol
+				Scollard
+				Serr_e_act_
+				Sigouin
+				Simard
+				St_prd__Amand
+				St_prd__Amour
+				St_prd__Aubin
+				St_prd__Denis
+				St_prd__F_e_act_lix
+				St_prd__Hilaire
+				St_prd__Isidore
+				St_prd__Martin
+				St_prd__Onge
+				St_prd__Pierre
+				Sylvestre
+				Teasdale
+				Thibeault
+				Tostevin
+				Toulouse
+				Trevisanut
+				Trottier
+				Turcotte
+				Vaillancourt
+				Viau
+				Villeneuve
+				Ziebarth
+			}
+		}
+		#frankaskois = {}
+		#albertain = {}
+		#columbien = {}
 	}
 	
 	barbarian_names = { 

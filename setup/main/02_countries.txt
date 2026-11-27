@@ -3515,7 +3515,7 @@ country = {
 			capital = 5297
 
 			own_control_core = {
-				5297 5299 7681 4159 5298 9315
+				5297 5299 7681 4159 5298 9315 7679 1475 1474
 			}
 		}
 		YKN = { #Yankton
@@ -3697,17 +3697,17 @@ country = {
 			capital = 5550
 
 			own_control_core = {
-				5550 5548 5549 5551 2747 2748 2746
+				5550 5548 5549 5551
 			}
 		}
 		PLP = { # Portage La Prairie
 			government = tribal_chiefdom
 			primary_culture = manitobain
-			religion = rivertracer
+			religion = ursuline
 			capital = 3792
 
 			own_control_core = {
-				3792 3793 3794 2350 2349
+				3792 3793 6717 9283
 			}
 		}
 		ETH = { # Esterhazy
@@ -3718,7 +3718,7 @@ country = {
 			centralization = -30
 
 			own_control_core = {
-				3013 3012 3011 8457 8454 3010 5976 5974 5975 9403 8898 8897 2153 440 9401 441 9402
+				3013 3012 3011 3010 5976
 			}
 		}
 		KEN = { # Kenora
@@ -3789,7 +3789,7 @@ country = {
 			capital = 1859
 		
 			own_control_core = {
-				1859 7149 1860 1858 3516
+				1859 7149 1860 1858 3516 6947 6945
 			}
 		}
 		MND = { #Minot
@@ -3799,7 +3799,7 @@ country = {
 			capital = 974
 		
 			own_control_core = {
-				974 7148 7147 9087 972 973 3934
+				974 7148 7147 9087 972 973 3934 9086
 			}
 		}
 		TEX = { # Most Serene and Glorious Kingdom of Texas
@@ -5253,14 +5253,14 @@ country = {
 				7828 2475 2476 7827 7829
 			}
 		}
-		LND = { #Langdon
+		LND = { #Assiniboia
 			government = tribal_chiefdom
-			primary_culture = bandarikjamenn
-			religion = lakeshore
-			capital = 6947
+			primary_culture = nakota
+			religion = sun_dance
+			capital = 921
 		
 			own_control_core = {
-				6947 6945
+				921 920 529 6635 4337 6633 528 8974 3565 343 919 341 341 4334 3567 8972 8973 3566 4336 4335 2152 2154
 			}
 		}
 		GND = { #Grand Forks
@@ -6523,6 +6523,26 @@ country = {
 
 			own_control_core = {
 				8614 8611 8616 8615 8613 8612 8614
+			}
+		}
+		WHT = { # Whitmore
+			government = tribal_chiefdom
+			primary_culture = metis
+			religion = loneranger
+			capital = 187
+
+			own_control_core = {
+				2348 187 2349 3794 5549 2748 2747 2350
+			}
+		}
+		BND = { # Brandon
+			government = tribal_chiefdom
+			primary_culture = prairielander
+			religion = veteranic
+			capital = 6716
+
+			own_control_core = {
+				6716 9085 6714 6715 8897 7525 7526 7524
 			}
 		}
 	}

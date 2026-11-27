@@ -118,7 +118,7 @@
 497={ #Arnold
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="wild_game"
 	civilization_value=10
 	barbarian_power=0
@@ -183,7 +183,7 @@
 659={ #Norfolk
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
 	barbarian_power=0
@@ -196,7 +196,7 @@
 959={ #Schuyler
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
 	barbarian_power=0
@@ -222,7 +222,7 @@
 961={ #Fremont
 	terrain="hills"
 	culture="dhegihan"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="incense"
 	civilization_value=10
 	barbarian_power=0
@@ -235,7 +235,7 @@
 1458={ #O'Neill
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="bodark"
 	civilization_value=10
 	barbarian_power=0
@@ -248,7 +248,7 @@
 1459={ #Neligh
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -261,7 +261,7 @@
 1460={ #Creighton
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="bodark"
 	civilization_value=10
 	barbarian_power=0
@@ -326,7 +326,7 @@
 2118={ #Belleville
 	terrain="steppes"
 	culture="jayhawker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="cloth"
 	civilization_value=10
 	barbarian_power=0
@@ -339,7 +339,7 @@
 2119={ #Beatrice
 	terrain="steppes"
 	culture="jayhawker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -469,7 +469,7 @@
 3897={ #Lexington
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
 	barbarian_power=0
@@ -482,7 +482,7 @@
 3898={ #Grand Island
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="steppe_horses"
 	civilization_value=10
 	barbarian_power=0
@@ -495,7 +495,7 @@
 3899={ #Hastings
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="vegetables"
 	civilization_value=10
 	barbarian_power=0
@@ -599,7 +599,7 @@
 5146={ #Ainsworth
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="steppe_horses"
 	civilization_value=10
 	barbarian_power=0
@@ -625,7 +625,7 @@
 5148={ #Brewster
 	terrain="hills"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -638,7 +638,7 @@
 5880={ #Omaha
 	terrain="hills"
 	culture="dhegihan"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="glass"
 	civilization_value=10
 	barbarian_power=0
@@ -651,7 +651,7 @@
 5881={ #Nebraska City
 	terrain="hills"
 	culture="dhegihan"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -664,7 +664,7 @@
 5882={ #Lincoln
 	terrain="farmland"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="earthware"
 	civilization_value=10
 	barbarian_power=0
@@ -677,7 +677,7 @@
 5883={ #Wahoo
 	terrain="hills"
 	culture="dhegihan"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="leather"
 	civilization_value=10
 	barbarian_power=0
@@ -768,7 +768,7 @@
 6778={ #McCook
 	terrain="steppes"
 	culture="grangelander"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="vegetables"
 	civilization_value=10
 	barbarian_power=0
@@ -781,7 +781,7 @@
 6779={ #Holdrege
 	terrain="steppes"
 	culture="grangelander"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="leather"
 	civilization_value=10
 	barbarian_power=0
@@ -945,7 +945,7 @@
 7311={ #Tecumseh
 	terrain="plains"
 	culture="dhegihan"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
 	barbarian_power=0
@@ -1097,7 +1097,7 @@
 7466={ #Albion
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="woad"
 	civilization_value=10
 	barbarian_power=0
@@ -1110,7 +1110,7 @@
 7467={ #Greeley
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="fur"
 	civilization_value=10
 	barbarian_power=0
@@ -1123,7 +1123,7 @@
 7468={ #Saint Paul
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="maize"
 	civilization_value=10
 	barbarian_power=0
@@ -1136,7 +1136,7 @@
 7648={ #Geneva
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="beer"
 	civilization_value=10
 	barbarian_power=0
@@ -1149,7 +1149,7 @@
 7649={ #York
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -1162,7 +1162,7 @@
 7650={ #Columbus
 	terrain="steppes"
 	culture="cornhusker"
-	religion="ozymandism"
+	religion="loneranger"
 	trade_goods="marble"
 	civilization_value=10
 	barbarian_power=0

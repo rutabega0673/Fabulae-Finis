@@ -1,0 +1,5 @@
+﻿color = rgb { 177 168 15 }
+color2 = rgb { 74 119 29 }
+
+ship_names = {
+}

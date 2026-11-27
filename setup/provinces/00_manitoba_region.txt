@@ -66,7 +66,7 @@
 1493={ #Stonewall
 	terrain="plains"
 	culture="metis"
-	religion="exovedate"
+	religion="united_church"
 	trade_goods="vegetables"
 	civilization_value=10
 	barbarian_power=0
@@ -79,7 +79,7 @@
 1494={ #La Salle
 	terrain="plains"
 	culture="manitobain"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="vegetables"
 	civilization_value=10
 	barbarian_power=0
@@ -92,7 +92,7 @@
 1495={ #Elie
 	terrain="plains"
 	culture="metis"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="grain"
 	civilization_value=10
 	barbarian_power=0
@@ -105,7 +105,7 @@
 1496={ #Selkirk
 	terrain="flood_plain"
 	culture="metis"
-	religion="exovedate"
+	religion="united_church"
 	trade_goods="grain"
 	civilization_value=10
 	barbarian_power=0
@@ -118,7 +118,7 @@
 1497={ #Winnipeg
 	terrain="flood_plain"
 	culture="metis"
-	religion="exovedate"
+	religion="united_church"
 	trade_goods="earthware"
 	civilization_value=10
 	barbarian_power=0
@@ -131,7 +131,7 @@
 2120={ #Vita
 	terrain="plains"
 	culture="plautdeitsch"
-	religion="exovedate"
+	religion="united_church"
 	trade_goods="grain"
 	civilization_value=10
 	barbarian_power=0
@@ -144,7 +144,7 @@
 2121={ #Steinbach
 	terrain="plains"
 	culture="plautdeitsch"
-	religion="exovedate"
+	religion="united_church"
 	trade_goods="amber"
 	civilization_value=10
 	barbarian_power=0
@@ -157,7 +157,7 @@
 2122={ #Grunthal
 	terrain="plains"
 	culture="plautdeitsch"
-	religion="exovedate"
+	religion="united_church"
 	trade_goods="beer"
 	civilization_value=10
 	barbarian_power=0
@@ -208,7 +208,7 @@
 
 2437={ #Opekamank
 	terrain="forest"
-	culture="metis"
+	culture="nihithaw"
 	religion="midewiwin"
 	trade_goods="fish"
 	civilization_value=10
@@ -287,7 +287,7 @@
 3331={ #Beausejour
 	terrain="plains"
 	culture="manitobain"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="fur"
 	civilization_value=10
 	barbarian_power=0
@@ -300,7 +300,7 @@
 3332={ #Pinawa
 	terrain="plains"
 	culture="metis"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="hemp"
 	civilization_value=10
 	barbarian_power=0
@@ -313,7 +313,7 @@
 3333={ #Lac Du Bonnet
 	terrain="plains"
 	culture="metis"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="rice"
 	civilization_value=10
 	barbarian_power=0
@@ -326,7 +326,7 @@
 3792={ #Portage La Prairie
 	terrain="plains"
 	culture="manitobain"
-	religion="exovedate"
+	religion="ursuline"
 	trade_goods="earthware"
 	civilization_value=10
 	barbarian_power=0
@@ -338,8 +338,8 @@
 
 3793={ #Macgregor
 	terrain="plains"
-	culture="metis"
-	religion="exovedate"
+	culture="manitobain"
+	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -365,7 +365,7 @@
 5548={ #Willowview
 	terrain="forest"
 	culture="metis"
-	religion="loneranger"
+	religion="united_church"
 	trade_goods="bodark"
 	civilization_value=10
 	barbarian_power=0
@@ -416,8 +416,8 @@
 
 6405={ #Falcon Lake
 	terrain="forest"
-	culture="metis"
-	religion="loneranger"
+	culture="anisininew"
+	religion="veteranic"
 	trade_goods="vegetables"
 	civilization_value=10
 	barbarian_power=0
@@ -429,8 +429,8 @@
 
 6406={ #Warroad
 	terrain="marsh"
-	culture="svenskamerikaner"
-	religion="loneranger"
+	culture="anisininew"
+	religion="veteranic"
 	trade_goods="wood"
 	civilization_value=10
 	barbarian_power=0
@@ -442,8 +442,8 @@
 
 6714={ #Rivers
 	terrain="steppes"
-	culture="dakota"
-	religion="loneranger"
+	culture="prairielander"
+	religion="veteranic"
 	trade_goods="grain"
 	civilization_value=10
 	barbarian_power=0
@@ -455,8 +455,8 @@
 
 6715={ #Shoal Lake
 	terrain="steppes"
-	culture="preiryansky"
-	religion="loneranger"
+	culture="prairielander"
+	religion="veteranic"
 	trade_goods="leather"
 	civilization_value=10
 	barbarian_power=0
@@ -468,8 +468,8 @@
 
 6716={ #Brandon
 	terrain="steppes"
-	culture="preiryansky"
-	religion="loneranger"
+	culture="prairielander"
+	religion="veteranic"
 	trade_goods="bodark"
 	civilization_value=10
 	barbarian_power=0
@@ -481,8 +481,8 @@
 
 6717={ #Neepawa
 	terrain="steppes"
-	culture="preiryansky"
-	religion="exovedate"
+	culture="prairielander"
+	religion="veteranic"
 	trade_goods="cattle"
 	civilization_value=10
 	barbarian_power=0
@@ -520,8 +520,8 @@
 
 8897={ #Russell
 	terrain="steppes"
-	culture="dakota"
-	religion="loneranger"
+	culture="prairielander"
+	religion="veteranic"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -559,8 +559,8 @@
 
 9085={ #Killarney
 	terrain="steppes"
-	culture="preiryansky"
-	religion="peyotist"
+	culture="prairielander"
+	religion="veteranic"
 	trade_goods="leather"
 	civilization_value=10
 	barbarian_power=0
@@ -573,7 +573,7 @@
 9281={ #Carman
 	terrain="plains"
 	culture="plautdeitsch"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="steppe_horses"
 	civilization_value=10
 	barbarian_power=0
@@ -586,7 +586,7 @@
 9282={ #Winkler
 	terrain="flood_plain"
 	culture="plautdeitsch"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="grain"
 	civilization_value=10
 	barbarian_power=0
@@ -599,7 +599,7 @@
 9283={ #Manitou
 	terrain="steppes"
 	culture="manitobain"
-	religion="exovedate"
+	religion="veteranic"
 	trade_goods="beer"
 	civilization_value=10
 	barbarian_power=0

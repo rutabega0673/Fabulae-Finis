@@ -143,7 +143,7 @@
 
 546={ #Wapawsik
 	terrain="taiga"
-	culture="metis"
+	culture="nihithaw"
 	religion="loneranger"
 	trade_goods="vegetables"
 	civilization_value=10
@@ -156,7 +156,7 @@
 
 547={ #Leaf Rapids
 	terrain="taiga"
-	culture="metis"
+	culture="nihithaw"
 	religion="loneranger"
 	trade_goods="amber"
 	civilization_value=10
@@ -182,7 +182,7 @@
 
 549={ #Amisk
 	terrain="taiga"
-	culture="metis"
+	culture="nihithaw"
 	religion="loneranger"
 	trade_goods="fur"
 	civilization_value=10
@@ -195,7 +195,7 @@
 
 1026={ #Cross Lake A
 	terrain="marsh"
-	culture="metis"
+	culture="nihithaw"
 	religion="midewiwin"
 	trade_goods="fish"
 	civilization_value=10
@@ -208,7 +208,7 @@
 
 1027={ #Wetikoweskwattam
 	terrain="marsh"
-	culture="metis"
+	culture="nihithaw"
 	religion="midewiwin"
 	trade_goods="vegetables"
 	civilization_value=10
@@ -221,7 +221,7 @@
 
 1028={ #Norway House
 	terrain="marsh"
-	culture="metis"
+	culture="nihithaw"
 	religion="midewiwin"
 	trade_goods="wood"
 	civilization_value=10
@@ -312,7 +312,7 @@
 
 2221={ #Smoky Burn
 	terrain="forest"
-	culture="preiryansky"
+	culture="metis"
 	religion="loneranger"
 	trade_goods="hallucinogenics"
 	civilization_value=10
@@ -325,7 +325,7 @@
 
 2222={ #The Pas
 	terrain="forest"
-	culture="preiryansky"
+	culture="metis"
 	religion="loneranger"
 	trade_goods="precious_metals"
 	civilization_value=10
@@ -338,7 +338,7 @@
 
 2580={ #Thompson
 	terrain="marsh"
-	culture="metis"
+	culture="nihithaw"
 	religion="loneranger"
 	trade_goods="fish"
 	civilization_value=10
@@ -351,7 +351,7 @@
 
 2581={ #Thicket Portage
 	terrain="marsh"
-	culture="metis"
+	culture="nihithaw"
 	religion="loneranger"
 	trade_goods="wood"
 	civilization_value=10

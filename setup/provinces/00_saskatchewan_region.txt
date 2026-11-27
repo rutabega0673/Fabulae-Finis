@@ -65,7 +65,7 @@
 
 440={ #Lanigan
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="wild_game"
 	civilization_value=10
@@ -78,7 +78,7 @@
 
 441={ #Humboldt
 	terrain="steppes"
-	culture="prairielander"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="steppe_horses"
 	civilization_value=10
@@ -91,7 +91,7 @@
 
 442={ #Watrous
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="prairielander"
 	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
@@ -299,7 +299,7 @@
 
 2151={ #Fort Qu Appelle
 	terrain="steppes"
-	culture="frankaskois"
+	culture="dakota"
 	religion="sun_dance"
 	trade_goods="buffalo"
 	civilization_value=10
@@ -325,7 +325,7 @@
 
 2153={ #Arlington Beach
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="prairielander"
 	religion="loneranger"
 	trade_goods="fruits"
 	civilization_value=10
@@ -351,7 +351,7 @@
 
 3010={ #Theodore
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="steppe_horses"
 	civilization_value=10
@@ -546,7 +546,7 @@
 
 4336={ #Valjean
 	terrain="steppes"
-	culture="frankaskois"
+	culture="prairielander"
 	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
@@ -624,7 +624,7 @@
 
 5974={ #Zala
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="earthware"
 	civilization_value=10
@@ -637,7 +637,7 @@
 
 5975={ #Wynyard
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="vegetables"
 	civilization_value=10
@@ -702,7 +702,7 @@
 
 5983={ #Carnduff
 	terrain="steppes"
-	culture="frankaskois"
+	culture="dakota"
 	religion="sun_dance"
 	trade_goods="cattle"
 	civilization_value=10
@@ -910,7 +910,7 @@
 
 7524={ #Melita
 	terrain="steppes"
-	culture="nakota"
+	culture="dakota"
 	religion="peyotist"
 	trade_goods="vegetables"
 	civilization_value=10
@@ -1066,7 +1066,7 @@
 
 8454={ #Canora
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10
@@ -1079,7 +1079,7 @@
 
 8457={ #Kamsack
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="wood"
 	civilization_value=10
@@ -1144,7 +1144,7 @@
 
 9401={ #Kelvington
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="buffalo"
 	civilization_value=10
@@ -1170,7 +1170,7 @@
 
 9403={ #Wadena
 	terrain="steppes"
-	culture="sztyeppefuto"
+	culture="preiryansky"
 	religion="loneranger"
 	trade_goods="cattle"
 	civilization_value=10

@@ -331,7 +331,7 @@
 		}
 
 	culture = {
-		manitobain = {}
+		#manitobain = {}
 		frankaskois = {}
 		albertain = {}
 		columbien = {}
