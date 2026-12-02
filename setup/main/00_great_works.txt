@@ -2,9 +2,9 @@ provinces = {
 	4381 = { # Manhattan
 		great_work=1
 	}
-#	4 = { # Roma
-#		great_work=4
-#	}
+	7317 = { # Chicago
+		great_work=19
+	}
 	642={ # Nashville
 		great_work=5
 	}
@@ -42,7 +42,7 @@ great_work_manager={
 			key="statue_of_liberty"
 			great_work_category="building"
 			great_work_state=great_work_state_completed
-			finished_date=450.10.1
+			finished_date=1886.10.28
 
 			great_work_name={
 				name="wonder_statue_of_liberty"
@@ -277,6 +277,29 @@ great_work_manager={
 			great_work_effect_selections={
 				{
 					great_work_effect="gw_effect_cahokia"
+					great_work_effect_tier = "gw_effect_tier_4"
+				}
+			}
+		}
+		19={
+			ancient_wonder = yes
+			key="temple_of_jupiter"
+			great_work_category="building"
+			great_work_state=great_work_state_completed
+			finished_date=450.10.1
+
+			great_work_name={
+				name="wonder_jupiter_temple"
+			}
+			great_work_components={
+				{
+					great_work_module="wonder_temple_of_jupiter"
+				}
+			}
+
+			great_work_effect_selections={
+				{
+					great_work_effect="gw_effect_temple_jupiter"
 					great_work_effect_tier = "gw_effect_tier_4"
 				}
 			}

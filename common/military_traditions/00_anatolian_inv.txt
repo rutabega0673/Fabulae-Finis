@@ -185,6 +185,7 @@
 			archers_offensive = 0.05
 			archers_morale = 0.1
 			light_infantry_morale = 0.05
+			musketeer_discipline = 0.10
 		} 
 		icon = greek_antigonid_path_5
 		requires = { lydian_path_5 }

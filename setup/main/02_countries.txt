@@ -12,7 +12,7 @@ country = {
 			republic_election_reforms_federal = martial_law
 			family=10
 			treasures = {
-				7 8 10
+				7 8 10 12
 			}
 
 			poptype_rights = {

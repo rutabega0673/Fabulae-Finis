@@ -1292,6 +1292,7 @@
 	slaves={
 		amount=10
 	}
+	holy_site=omen_founders
 }
 
 4381={ #Manhattan
@@ -1619,6 +1620,7 @@
 	slaves={
 		amount=4
 	}
+	holy_site=omen_washington
 }
 
 5486={ #Arlington

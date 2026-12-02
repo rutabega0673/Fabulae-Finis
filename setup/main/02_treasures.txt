@@ -80,5 +80,12 @@ treasure_manager = {
 				local_defensive = 0.2
 			}
 		}
+		12 = { # Zouave Uniform
+			key = "ff_treasure_zouave_uniform"
+			icon = "ff_treasure_zouave_uniform"
+			state_modifier = {
+				local_cohort_start_experience = 10
+			}
+		}
 	}
 }

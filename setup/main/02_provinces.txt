@@ -35,4 +35,16 @@ provinces = { #Any entry must contain a comment with city name.
 	8219 = { #Rock Island
 		modifier = { modifier = rock_island_arsenal always = yes }
 	}
+
+	8216 = { #French Quarter
+		modifier = { modifier = french_quarter always = yes }
+	}
+
+	7231 = { #Louisiana State Capital 
+		modifier = { modifier = louisiana_state_capital always = yes }
+	}
+	
+	1497 = { #The Forks
+		modifier = { modifier = the_forks always = yes }
+	}
 }

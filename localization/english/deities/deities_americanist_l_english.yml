@@ -24,8 +24,8 @@
  omen_usa_dream_desc:0 "#Y Americanist God#!\nThe American Drean is the god who promises abundance, prosperity, and upward ascent to those who labor faithfully, though his favor is fickle and unevenly bestowed."
  
  deity_founders:0 "$omen_founders$"
- omen_founders:0 "The Founders"
- omen_founders_desc:0 "#Y Americanist Gods#!\nThe Founders were divine council of lesser gods who shaped America's laws and institutions, crucial to the formation of the early Republic. Their teachings are still studied today, helping to shape a more perfect Union. Although some worship these Founders individually, such as Founder Jefferson or Founder Franklin, it is common practice to group them all together, as with a nation, the whole is greater than the sum of the parts."
+ omen_founders:0 "Franklin"
+ omen_founders_desc:0 "#Y Americanist Founder#!\nA genius inventor, Founder Franklin was able to harness the power of electricity to create powerful inventions. He is worshipped as a deity of innovation and wisdom, as well as having a fertility cult."
 
  deity_revere:0 "$omen_revere$"
  omen_revere:0 "Revere"
