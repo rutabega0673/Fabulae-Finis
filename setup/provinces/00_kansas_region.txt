@@ -947,24 +947,27 @@
 	culture="dhegihan"
 	religion="loneranger"
 	trade_goods="cattle"
-	civilization_value=10
+	civilization_value=14
 	barbarian_power=0
 	province_rank="settlement"
 	tribesmen={
-		amount=1
+		amount=3
 	}
 }
 
 7312={ #Falls City
 	terrain="plains"
 	culture="dhegihan"
-	religion="ozymandism"
+	religion="conclavian"
 	trade_goods="fish"
-	civilization_value=10
+	civilization_value=14
 	barbarian_power=0
 	province_rank="settlement"
+	freemen={
+		amount=2
+	}
 	tribesmen={
-		amount=1
+		amount=3
 	}
 }
 
@@ -973,11 +976,25 @@
 	culture="dhegihan"
 	religion="catholic"
 	trade_goods="hallucinogenics"
-	civilization_value=10
+	civilization_value=16
 	barbarian_power=0
 	province_rank="settlement"
-	tribesmen={
+	freemen={
+		religion="heartful"
 		amount=1
+	}
+	freemen={
+		religion="twainist"
+		amount=1
+	}
+	freemen={
+		amount=1
+	}
+	slaves={
+		amount=2
+	}
+	tribesmen={
+		amount=3
 	}
 }
 

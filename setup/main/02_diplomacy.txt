@@ -142,6 +142,7 @@ diplomacy = {
 
 	## Upper Twainists / League of Sugar Loaf
 	defensive_league = {
+		member = MPL
 		member = WNO
 		member = DBQ
 		member = GAL

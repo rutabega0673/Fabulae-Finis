@@ -152,7 +152,7 @@ episcopalian = { # Episcopalian/Proto Cavalier
 	sacrifice_sound = "event:/SFX/UI/Religion/sfx_ui_religion_generic_sacrifice"
 }
 ## Catholic ##
-catholic = { # Catholic- All catholic derived faiths for now
+catholic = { # Conclavian
 	color = rgb { 200 200 200 }
 	modifier = {
 		happiness_for_wrong_culture_group_modifier = 0.03
@@ -839,7 +839,7 @@ missisippian = { # Cahokian
 	sacrifice_sound = "event:/SFX/UI/Religion/sfx_ui_religion_generic_sacrifice"
 }
 ozymandism = { # Bellamyite
-	color = rgb { 20 92 30 }
+	color = rgb { 179 1 1} #{ 30 43 109 }
 	modifier = { 
 		happiness_for_same_culture_modifier = 0.03
 		global_freemen_output = 0.05

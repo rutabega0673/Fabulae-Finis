@@ -1024,7 +1024,7 @@
 8216={ #New Orleans
 	terrain="marsh"
 	culture="nolan"
-	religion="vodou"
+	religion="twainist"
 	trade_goods="dye"
 	civilization_value=28
 	barbarian_power=0

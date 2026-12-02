@@ -220,9 +220,9 @@ country = {
 			}
 		}
 		NOL = { #New Orleans
-			government = plutocratic_republic
+			government = aristocratic_republic
 			primary_culture = nolan
-			religion = vodou
+			religion = twainist
 			capital = 8216
 
 			technology={
@@ -1645,7 +1645,7 @@ country = {
 		MPL = { #Twin Cities
 			government = democratic_republic
 			primary_culture = minnesotan
-			religion = ozymandism
+			religion = twainist
 			capital = 8025
 			family=2
 
@@ -1657,8 +1657,8 @@ country = {
 			}
 
 			own_control_core = {
-				8025 8024 8026 3993 327 8405 8406 8407 7077 7075 7076 7074 
-				1908 1907 329 328
+				8025 8024 8026 327 7077 
+				328
 			}
 		}
 
@@ -1693,22 +1693,15 @@ country = {
 			}
 
 			own_control_core = {
-				8151 239 8149 68 70 8150 69
+				8151 239 8149 68 70 8150 69 8406 8407
 			}
 		}
 		ALX = { #Alexandria
-			government = tribal_kingdom
+			government = tribal_chiefdom
 			primary_culture = minnesotan
 			religion =lakeshore
 			capital = 8648
 			family=3
-
-			technology={
-				military_tech={ level=1 progress=0 }
-				civic_tech={ level=1 progress=0 }
-				religious_tech= { level=1 progress=0  }
-				oratory_tech= { level=1 progress =0 }
-			}
 
 			own_control_core = {
 				8648 1753 1754 1752 5363 1478
@@ -1733,7 +1726,7 @@ country = {
 			}
 		}
 		DUL = { #Duluth
-			government = plutocratic_republic
+			government = oligarchic_republic
 			primary_culture = copperhead
 			religion = lakeshore
 			capital = 2711
@@ -1763,7 +1756,7 @@ country = {
 			}
 
 			own_control_core = {
-				237 3557 238 3558 3556 3555 7454
+				237 3557 238 3558 3556 3555 7454 7074 7075 7076
 			}
 		}
 		MOH = { #Moorhead
@@ -1801,7 +1794,7 @@ country = {
 			}
 		}
 		NEU = { #New Ulm
-			government = democratic_republic
+			government = aristocratic_republic
 			primary_culture = minnesotan
 			religion = lutheran
 			capital = 1909
@@ -1814,7 +1807,7 @@ country = {
 			}
 
 			own_control_core = {
-				1909
+				1909 1908 8405 1907 1910 329
 			}
 		}
 		TEN = { #Tennessee
@@ -2644,7 +2637,7 @@ country = {
 			}
 
 			own_control_core = {
-				6428 1182 1184 8568 8569 8173 8567 4591 6399 1910
+				6428 1182 1184 8568 8569 8173 8567 4591 6399
 			}
 		}
 		EMD = { # Emerald Kingdom
@@ -2986,7 +2979,7 @@ country = {
 			}
 
 			own_control_core = {
-				1097 7452 1095 1098 1096 3995 3994 3996
+				1097 7452 1095 1098 1096 3995 3994 3996 3993
 			}
 		}
 		KAS = { # Kansas
