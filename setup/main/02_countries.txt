@@ -220,9 +220,9 @@ country = {
 			}
 		}
 		NOL = { #New Orleans
-			government = aristocratic_republic
+			government = oligarchic_republic
 			primary_culture = nolan
-			religion = twainist
+			religion = vodou
 			capital = 8216
 
 			technology={
@@ -240,8 +240,8 @@ country = {
 			}
 
 			own_control_core = {
-				5482 5481 5479 5480 5503 5504 8484 8216 8485
-				2696 7232 7231 7230 7517 7233 7518 7519
+				5482 5481 5479 5480 5503 8484 8216 8485
+				7230 7518 7519 7518
 				887
 			}
 		}
@@ -668,7 +668,7 @@ country = {
 			}
 
 			own_control_core = {
-				5506 5505
+				5506 5505 5504
 			}
 		}
 
@@ -2948,16 +2948,16 @@ country = {
 			}
 		}
 		EAU = { #Eau Claire
-			government = tribal_kingdom
+			government = democratic_republic
 			primary_culture = driftlander
-			religion = lakeshore
+			religion = twainist
 			capital = 2024 
 
 			technology={
-				military_tech={ level=1 progress=0 }
-				civic_tech={ level=1 progress=0 }
-				religious_tech= { level=1 progress=0  }
-				oratory_tech= { level=1 progress =0 }
+				military_tech={ level=2 progress=0 }
+				civic_tech={ level=2 progress=0 }
+				religious_tech= { level=2 progress=0  }
+				oratory_tech= { level=2 progress =0 }
 			}
 
 			own_control_core = {
@@ -6536,6 +6536,23 @@ country = {
 
 			own_control_core = {
 				6716 9085 6714 6715 8897 7525 7526 7524
+			}
+		}
+		BTS = { #Baton Rouge
+			government = oligarchic_republic
+			primary_culture = nolan
+			religion = twainist
+			capital = 7231
+
+			technology={
+				military_tech={ level=2 progress=0 }
+				civic_tech={ level=2 progress=0 }
+				religious_tech= { level=2 progress=0  }
+				oratory_tech= { level=2 progress =0 }
+			}
+
+			own_control_core = {
+				7231 7232 2696 7233 7517
 			}
 		}
 	}

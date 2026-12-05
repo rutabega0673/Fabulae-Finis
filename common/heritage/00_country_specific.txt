@@ -554,3 +554,81 @@ maritime_kingdom_heritage = {
       tag = MRI
    }
 }
+ulmland_heritage = {
+   	modifier = {
+      #good
+      global_monthly_food_modifier = 0.05 
+      mercenary_land_maintenance_cost = -0.1
+    #bad
+      agressive_expansion_monthly_change = 0.03
+   }
+
+   trigger = {
+      tag = NEU
+   }
+}
+twin_cities_heritage = {
+   	modifier = {
+      #good
+      research_points_modifier = 0.05
+      diplomatic_relations = 2
+    #bad
+      war_score_cost = 0.10
+   }
+
+   trigger = {
+      tag = MPL
+   }
+}
+stc_heritage = {
+   	modifier = {
+      #good
+      light_cavalry_morale = 0.10
+      happiness_for_same_religion_modifier = 0.03
+    #bad
+      change_pantheon_cost_modifier = 0.15
+   }
+
+   trigger = {
+      tag = STC
+   }
+}
+grand_command_heritage = {
+   	modifier = {
+      #good
+      happiness_for_wrong_culture_group_modifier = 0.03
+      mercenary_land_maintenance_cost = -0.10
+    #bad
+      subject_loyalty = -10
+   }
+
+   trigger = {
+      tag = ONT
+   }
+}
+mahonic_heritage = {
+   	modifier = {
+      #good
+      build_cost = -0.10
+      global_manpower_modifier = 0.05
+    #bad
+      research_points_modifier = -0.05
+   }
+
+   trigger = {
+      tag = BOS
+   }
+}
+arlington_heritage = {
+   	modifier = {
+      #good
+      fabricate_claim_cost_modifier = -0.30
+      discipline = 3
+    #bad
+      manpower_recovery_speed = -0.05
+   }
+
+   trigger = {
+      tag = ARL
+   }
+}

@@ -3257,3 +3257,26 @@ TRT = { #Trenton
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 }  }
 	}
 }
+
+BTS = { # Baton Rouge
+	pattern = "pattern_solid.tga"
+	color1 = rgb { 28 28 95 }
+	color2 = rgb { 150 20 41 }
+	colored_emblem = {
+		texture = "ce_qc_fleur.dds"
+		color1 = "offwhite"
+		instance = { position = { 0.25 0.28 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_castle_random.dds"
+		color1 = "offwhite"
+		color2 = "offwhite"
+		instance = { position = { 0.75 0.3 } scale = { 0.65 0.65 }  }
+	}
+	colored_emblem = {
+		texture = "ce_union_jack_old.dds"
+		color1 = rgb { 150 20 41 }
+		color2 = "offwhite"
+		instance = { position = { 0.5 0.75 } scale = { 1.1 0.8 }  }
+	}
+}

@@ -158,7 +158,7 @@ louisianais_heritage = {
 houma_heritage = {
    	modifier = {
         #good
-        global_monthly_food_modifier = 0.05
+        marsh_combat_bonus = 0.10
         happiness_for_wrong_culture_modifier = 0.06
        #bad
         slaves_move_cost_modifier = 0.15
@@ -1325,6 +1325,47 @@ wampanoag_heritage = {
 
    trigger = {
         primary_culture = wampanoag
+	}
+}
+nolan_heritage = {
+   modifier = {
+      #good
+      global_export_commerce_modifier = 0.05
+      global_freemen_happyness = 0.08
+
+      #bad
+      monthly_corruption = 0.04
+   }
+
+   trigger = {
+        primary_culture = nolan
+	}
+}
+isleno_heritage = {
+   modifier = {
+      #good
+      mercenary_naval_maintenance_cost = -0.25
+      global_freemen_happyness = 0.05
+      #bad
+       price_root_out_pirates_cost_modifier = 0.25
+   }
+
+   trigger = {
+        primary_culture = isleno
+	}
+}
+lway_viet_heritage = {
+   modifier = {
+      #good
+      global_export_commerce_modifier = 0.05
+      global_freemen_happyness = 0.08
+
+      #bad
+      monthly_corruption = 0.04
+   }
+
+   trigger = {
+        primary_culture = lway_viet
 	}
 }
 #Culture Group
