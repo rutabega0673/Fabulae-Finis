@@ -1,0 +1,75 @@
+﻿country_decisions = {
+
+	#Form West Florida
+	form_west_florida = {
+		potential = {
+			num_of_cities >= 1
+			is_republic = yes
+			OR = {
+				country_culture_group = louisianais
+				primary_culture = gulfard
+			}
+			NOR = {
+				is_tier_1_formable_trigger = yes
+				is_tier_2_formable_trigger = yes
+				is_endgame_tag_trigger = yes
+				has_variable = has_formed_west_florida
+				primary_culture = paw_paw
+				tag = NOL
+		}
+	}
+
+	highlight = {
+		scope:province = {
+			OR = {
+				is_in_area = baton_rouge_area
+			}
+		}
+	}
+
+	allow = {
+		custom_tooltip = {
+			text = "formable_not_west_florida_exists"
+			NOT = {
+				any_country = {
+					tag = FH1
+				}
+			}
+		}
+		can_form_nation_trigger = yes
+		owns_or_subject_owns_area = baton_rouge_area
+	}
+	effect = {
+		custom_tooltip = "tier_1_formable_tooltip"
+		change_country_name = WEST_FLORIDA_NAME
+		add_2_free_province_investments = yes
+		change_country_name = WEST_FLORIDA_NAME
+		hidden_effect = {
+			change_country_color = achaean_league_color
+			change_country_tag = FH1
+			change_country_flag = "WEST_FLORIDA_FLAG"
+			set_variable = has_formed_west_florida
+			if = {
+				limit = { 
+					country_culture_group = louisianais
+				}
+				change_country_name = WEST_FLORIDA_NAME_FRENCH
+				change_country_adjective = WEST_FLORIDA_ADJECTIVE
+			}
+			else = {
+				change_country_adjective = WEST_FLORIDA_ADJECTIVE
+			}
+		}
+
+		capital_scope = {
+			capital_formable_small_effect = yes
+			formable_capital_modifier_normal_effect = yes
+		}
+
+		ai_will_do = {
+			base = 1
+		}
+	}
+}
+
+}

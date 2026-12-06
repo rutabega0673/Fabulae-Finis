@@ -834,3 +834,31 @@ NEW_JERSEY_FLAG = {
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 }  }
 	}
 }
+
+WEST_FLORIDA_FLAG = { # West Florida
+	pattern = "pattern_solid.tga"
+	color1 = achaean_league_color
+	color2 = rgb { 150 20 41 }
+	colored_emblem = {
+		texture = "ce_qc_fleur.dds"
+		color1 = "offwhite"
+		instance = { position = { 0.17 0.28 } scale = { 0.4 0.4 } }
+	}
+	colored_emblem = {
+		texture = "ce_star_05.dds"
+		color1 = "offwhite"
+		instance = { position = { 0.5 0.28 } scale = { 0.45 0.45 } }
+	}
+	colored_emblem = {
+		texture = "ce_castle_random.dds"
+		color1 = "offwhite"
+		color2 = "offwhite"
+		instance = { position = { 0.82 0.3 } scale = { 0.5 0.5 }  }
+	}
+	colored_emblem = {
+		texture = "ce_union_jack_old.dds"
+		color1 = rgb { 150 20 41 }
+		color2 = "offwhite"
+		instance = { position = { 0.5 0.75 } scale = { 1.1 0.8 }  }
+	}
+}

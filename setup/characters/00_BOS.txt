@@ -1,0 +1,62 @@
+﻿"BOS"={
+	country="BOS"
+	40={ 
+		first_name="Keziah"
+		nickname="NICKNAME_OMNISTAR"
+		family = c:BOS.fam:Mahonic
+		birth_date=2100.1.1
+		death_date=2285.1.1 
+		culture="bayfolk"
+		religion="gothic"
+		no_stats=yes
+		add_martial=12
+		add_charisma=9
+		add_finesse=8
+		add_zeal=9
+		no_traits=yes
+		add_trait="conqueror"
+		add_trait="founder"
+		add_trait="zealous"
+	}
+	41={ 
+		first_name="Liam"
+		nickname="NICKNAME_ARCHITECT"
+		family = c:BOS.fam:Mahonic
+		father=char:40
+		birth_date=2277.8.20
+		death_date = 2322.7.16
+		culture="bayfolk"
+		religion="gothic"
+		no_stats=yes
+		add_martial=6
+		add_charisma=6
+		add_finesse=10
+		add_zeal=10
+		no_traits=yes
+		add_trait="founder"
+		add_trait="wise"
+		add_trait="scholar"
+	}
+	42={ 
+		first_name="Robert"
+		family = c:BOS.fam:Mahonic
+		father=char:41
+		birth_date=2304.9.25
+		culture="bayfolk"
+		religion="gothic"
+		no_stats=yes
+		add_martial=3
+		add_charisma=2
+		add_finesse=7
+		add_zeal=8
+		no_traits=yes
+		add_trait="pious"
+		add_trait="incapable"
+		add_trait="cautious"
+		add_gold=500
+		add_popularity=50
+		c:BOS={
+			set_as_ruler=char:42
+		}
+	}
+}

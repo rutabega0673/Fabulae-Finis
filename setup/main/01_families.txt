@@ -128,5 +128,19 @@ family={
 			prestige=150
 			color = 1
 		}
+		18 = {
+			key = "DeSkipwith"
+			owner=BTS
+			culture=nolan
+			prestige=100
+			color = 2
+		}
+		19 = {
+			key = "Mahonic"
+			owner=BOS
+			culture=bayfolk
+			prestige=350
+			color = 3
+		}
 	}
 }

@@ -193,6 +193,13 @@
  form_pennsyltucky_desc:0 "Pennsyltucky is the rugged landscape of our home, the interior of Keystone."
  PENNSYLTUCKY_NAME:0 "Pennsyltucky"
  PENNSYLTUCKY_ADJECTIVE:0 "Pennsyltuckian"
+
+ form_west_florida:0 "Restore the Republic of West Florida"
+ form_west_florida_desc:0 "Our records tell of a breakaway republic, called 'West Florida', which broke away from the Spanish in 1810 to join the United States. If we were to take this area, we could legitimize ourselves as claimaints to this short-lived state..."
+ WEST_FLORIDA_NAME_FRENCH:0 "Lwès Florid"
+ WEST_FLORIDA_ADJECTIVE_FRENCH:0 "Lwès Floridiais"
+ WEST_FLORIDA_NAME:0 "West Florida"
+ WEST_FLORIDA_ADJECTIVE:0 "West Floridian"
  
 
  ## Formable Events ##

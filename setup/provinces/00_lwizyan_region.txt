@@ -765,7 +765,7 @@
 }
 
 7230={ #LaPlace
-	terrain="farmland"
+	terrain="flood_plain"
 	culture="nolan"
 	religion="vodou"
 	trade_goods="shells"
@@ -792,7 +792,7 @@
 }
 
 7231={ #Baton Rouge
-	terrain="farmland"
+	terrain="flood_plain"
 	culture="nolan"
 	religion="twainist"
 	trade_goods="honey"
@@ -1039,7 +1039,7 @@
 }
 
 8216={ #New Orleans
-	terrain="marsh"
+	terrain="flood_plain"
 	culture="nolan"
 	religion="vodou"
 	trade_goods="dye"

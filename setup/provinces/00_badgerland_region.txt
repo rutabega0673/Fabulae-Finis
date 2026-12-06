@@ -41,7 +41,7 @@
 }
 
 575={ #Pawāhān-Sīpiah
-	terrain="plains"
+	terrain="forest"
 	culture="cheesehead"
 	religion="unitarian_universialism"
 	trade_goods="rice"
@@ -221,7 +221,7 @@
 }
 
 2025={ #Neillsville
-	terrain="plains"
+	terrain="forest"
 	culture="hoocak"
 	religion="lakeshore"
 	trade_goods="tobacco"
@@ -239,7 +239,7 @@
 }
 
 2026={ #Marshfield
-	terrain="plains"
+	terrain="forest"
 	culture="hoocak"
 	religion="lakeshore"
 	trade_goods="horses"
@@ -797,7 +797,7 @@
 }
 
 5124={ #Wanikaqmiw
-	terrain="plains"
+	terrain="forest"
 	culture="wisconsindeutsch"
 	religion="lakeshore"
 	trade_goods="grain"

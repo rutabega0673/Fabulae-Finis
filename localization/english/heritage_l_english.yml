@@ -99,9 +99,16 @@
  grand_command_heritage:0 "Heritage of the Dominion Grand Command"
  grand_command_heritage_desc:0 ""
  mahonic_heritage:0 "Mahonic Heritage"
- mahonic_heritage_desc:0 ""
+ mahonic_heritage_desc:0 "New England has been helmed by the venerable Mahonics, a dynasty whose origins lay in the legendary Keziah 'Omnistar' Mahonic, a figure who emerges sometime near the end of the Event, and manages to carve a territory for himself in and around the city of Boston. The Mahonics are known for their patronizing of the arts and cultures, along with their great conquests and history of military tradition."
  arlington_heritage:0 "Heritage of the Great Cemetary"
- arlington_heritage_desc:0 ""
+ arlington_heritage_desc:0 "Sitting across from Washington D.C, Arlington is most well known for the vast cemetary that dominates the city. Thousands upon thousands of the heroes of Old America are buried here, along with post-Event figures worthy enough to be buried in the most holiest of burial grounds. During the 2nd American Revolution, the city itself saw some of the most fierce fighting since the times of the Event. Now, the steadfast Arlingtonites stand their ground guarding the nation's capital."
+ baton_rouge_heritage:0 "Heritage of Vanquishing Scholars"
+ baton_rouge_heritage_desc:0 "Once fought over by the French, Spanish, Americans, and West Floridians, Baton Rouge is contested once again. The destabilization of many Twainist republics some 30 years prior led to many disenfranchised exiles taking up mercenary work, or in this case, carving out a state for their own."
+ indiana_rust_cult_heritage:0 "Heritage of the Marauding Rust Cultists"
+ indiana_rust_cult_heritage_desc:0 "From their mighty fortress in Indianapolis, the fearsome Hoosiers raid their neighbors without discretion. Recently, they have been coming into conflict with the Commonwealth of Kentucky and Cincinatti. After all, who could resist the vast riches of these lands?"
+ green_mountain_heritage:0 "Heritage of the Green Mountains"
+ green_mountain_heritage_desc:0 "In response to a failed incursion by Liam Mahonic, the disparate Vermonter tribes united themselves into a republic, inspired by the legendary Green Mountains Republic. The nascent republic is modeled in the traditional Yankee style, but the republic is not aligned with the reformed United States, despite the best efforts of President Smithson."
+ 
  ## Culture Groups ##
  mid_atlantic_heritage:0 "Mid-Atlantic Heritage"
  mid_atlantic_heritage_desc:0 "The bustling city states and kingdoms of the Mid-Atlantic are prolific merchants, importing goods from as far away as the distant lands of Brazil. Much like their ancient forefathers, they are quick to a fight, although these days it is usually against their own kin, rather than the tyrannical Redcoats of yore. They are proud of their republican legacy, and even if they are not a republic in name, many traditions and institutions of the old America have been carried down throughout the ages."

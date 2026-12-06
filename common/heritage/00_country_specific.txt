@@ -623,12 +623,51 @@ arlington_heritage = {
    	modifier = {
       #good
       fabricate_claim_cost_modifier = -0.30
-      discipline = 3
+      discipline = 0.03
     #bad
       manpower_recovery_speed = -0.05
    }
 
    trigger = {
       tag = ARL
+   }
+}
+baton_rouge_heritage = {
+   	modifier = {
+      #good
+      mercenary_land_maintenance_cost = -0.10
+      ruler_popularity_gain = 0.04
+    #bad
+      global_pop_conversion_speed_modifier = -0.05
+   }
+
+   trigger = {
+      tag = BTS
+   }
+}
+indiana_rust_cult_heritage = {
+   	modifier = {
+      #good
+      enslavement_efficiency = 0.05
+      fort_maintenance_cost = -0.10
+    #bad
+      diplomatic_reputation = -2
+   }
+
+   trigger = {
+      tag = IND
+   }
+}
+green_mountain_heritage = {
+   	modifier = {
+      #good
+      monthly_political_influence_modifier = 0.05
+      global_freemen_happyness = 0.05
+    #bad
+      fort_maintenance_cost = 0.05
+   }
+
+   trigger = {
+      tag = VMT
    }
 }

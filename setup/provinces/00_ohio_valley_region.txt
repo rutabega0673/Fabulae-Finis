@@ -1,5 +1,5 @@
 ﻿180={ #Seymour
-	terrain="plains"
+	terrain="hills"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="bodark"
@@ -15,7 +15,7 @@
 }
 
 181={ #Salem
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="wood"
@@ -31,7 +31,7 @@
 }
 
 183={ #Jeffersonville
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="glass"
@@ -47,7 +47,7 @@
 }
 
 184={ #Bedford
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="wood"
@@ -63,7 +63,7 @@
 }
 
 185={ #New Albany
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="fruits"
@@ -282,7 +282,7 @@
 }
 
 3760={ #Tell City
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="base_metals"
@@ -298,7 +298,7 @@
 }
 
 3761={ #Jasper
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="stone"
@@ -398,7 +398,7 @@
 }
 
 4431={ #Ellettsville
-	terrain="plains"
+	terrain="forest"
 	culture="hoosier"
 	religion="revelationist"
 	trade_goods="maple"
@@ -430,7 +430,7 @@
 }
 
 4433={ #Vincennes
-	terrain="plains"
+	terrain="forest"
 	culture="paw_paw"
 	religion="revelationist"
 	trade_goods="hemp"
@@ -510,7 +510,7 @@
 }
 
 5697={ #Columbus
-	terrain="plains"
+	terrain="hills"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="iron"
@@ -606,7 +606,7 @@
 }
 
 6759={ #Bloomington
-	terrain="plains"
+	terrain="hills"
 	culture="hoosier"
 	religion="revelationist"
 	trade_goods="fur"
@@ -871,7 +871,7 @@
 }
 
 11645={ #Boonville
-	terrain="plains"
+	terrain="forest"
 	culture="butternutter"
 	religion="revelationist"
 	trade_goods="base_metals"
