@@ -47,4 +47,122 @@ provinces = { #Any entry must contain a comment with city name.
 	1497 = { #The Forks
 		modifier = { modifier = the_forks always = yes }
 	}
+
+	4077 = { #Independence Hall
+		modifier = { modifier = independence_hall always = yes }
+	}
+
+	#Abandoned Industrial sites across the Rust Belt
+	9588 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	6214 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	8806 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	571 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	9035 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	2909 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	7498 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+
+	8592 = { #Rusted Giant 
+		modifier = { modifier = rusted_giant always = yes }
+	}
+	#Iron Range Mines
+	7455 = { #Iron Range Mines
+		modifier = { modifier = iron_range_mines always = yes }
+	}
+
+	1306 = { #Iron Range Mines
+		modifier = { modifier = iron_range_mines always = yes }
+	}
+
+	8060 = { #Iron Range Mines
+		modifier = { modifier = iron_range_mines always = yes }
+	}
+
+	8059 = { #Iron Range Mines
+		modifier = { modifier = iron_range_mines always = yes }
+	}
+
+	7454 = { #Iron Range Mines
+		modifier = { modifier = iron_range_mines always = yes }
+	}
+
+	## University
+	1183 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	2082 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	6428 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	8166 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	1857 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	8025 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	8024 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	4946 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	1125 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	7317 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	7231 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	7761 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	84 = { #University
+		modifier = { modifier = university always = yes }
+	}
+
+	6535 = { #University
+		modifier = { modifier = university always = yes }
+	}
+	
+	5797 = { #University
+		modifier = { modifier = university always = yes }
+	}
 }
