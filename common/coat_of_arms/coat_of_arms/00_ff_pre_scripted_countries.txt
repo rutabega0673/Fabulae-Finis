@@ -3280,3 +3280,73 @@ BTS = { # Baton Rouge
 		instance = { position = { 0.5 0.75 } scale = { 1.1 0.8 }  }
 	}
 }
+
+CPR = { # Copperland
+	pattern = "pattern_checkers_2x2.tga"
+	color1 = rgb { 30 80 70 }
+	color2 = rgb { 135 82 23 }
+	colored_emblem = {
+		texture = "ce_pickaxe_hammer.dds"
+		color1 = rgb { 135 82 23 }
+		color2 = rgb { 135 82 23 }
+		instance= { scale = { 0.8 0.8 } } 
+	}
+}
+
+CDR = { # Hawkeye
+	pattern = "pattern_diagonal_split_01.tga"
+	color1 = rgb { 36 36 29 }
+	color2 = "epirus_yellow"
+	colored_emblem = {
+		texture = "ce_eagle_05.dds"
+		color1 = "mid_grey"
+		color2 = "roman_gold"
+		#instance = { position = { 0.25 0.28 } scale = { 0.5 0.5 } }
+	}
+}
+
+DEC = { # Decorah
+	pattern = "pattern_icelandic_01.dds"
+	color1 = "garnet_red"
+	color2 = "navy_blue"
+	color3 = "offwhite"
+	colored_emblem = {
+		texture = "ce_decorah_luther.dds"
+		color1 = "silver"
+		#instance = { position = { 0.25 0.28 } scale = { 0.5 0.5 } }
+	}
+}
+
+BMJ = { # Bemidji
+	pattern = "pattern_horizontal_split_01.tga"
+	color1 = "ck2_green"
+	color2 = "epirus_yellow"
+	colored_emblem = {
+		texture = "ce_pine.dds"
+		color1 = "ck2_green"
+		color2 = "rust_brown"
+		#instance = { position = { 0.25 0.28 } scale = { 0.5 0.5 } }
+	}
+}
+
+MPL = { # Twin Cities
+	pattern = "pattern_vertical_split_01.tga"
+	color1 = rgb { 75 65 100 }
+	color2 = "offwhite"
+	colored_emblem = {
+		texture = "ce_waves_03_ck3.dds"
+		color1 = "ck2_blue"
+		color2 = "offwhite"
+		instance = { position = { 0.5 0.5 } rotation = 45 }
+	}
+	colored_emblem = {
+		texture = "ce_gears.dds"
+		color1 = "epirus_yellow"
+		instance = { position = { 0.5 0.5 } scale = { 0.85 0.85 } }
+	}
+	colored_emblem = {
+		texture = "ce_flat_star.dds"
+		color1 = "epirus_yellow"
+		instance = { position = { 0.5 0.5 } scale = { 0.35 0.35 } }
+	}
+}
