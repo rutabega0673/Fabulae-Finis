@@ -373,7 +373,7 @@
 	}
 }
 
-6427={ #Hiromaha Nige
+6427={ #Guttenberg
 	terrain="hills"
 	culture="driftlander"
 	religion="twainist"
@@ -517,7 +517,7 @@
 	}
 }
 
-8167={ #Hižukmąk'e
+8167={ #Dubuque
 	terrain="farmland"
 	culture="driftlander"
 	religion="twainist"

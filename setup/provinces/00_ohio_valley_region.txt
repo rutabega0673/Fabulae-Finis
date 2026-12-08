@@ -250,7 +250,7 @@
 }
 
 3349={ #Muncie
-	terrain="plains"
+	terrain="forest"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="grain"
@@ -823,7 +823,7 @@
 }
 
 11639={ #Bluffton
-	terrain="plains"
+	terrain="forest"
 	culture="buckeye"
 	religion="catholic"
 	trade_goods="beer"
@@ -855,7 +855,7 @@
 }
 
 11641={ #Portland
-	terrain="plains"
+	terrain="forest"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="tubers"

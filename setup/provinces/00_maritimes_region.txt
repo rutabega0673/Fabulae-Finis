@@ -207,7 +207,7 @@
 }
 
 1145={ #Tatamagouche
-	terrain="hills"
+	terrain="mountain"
 	culture="maritimer"
 	religion="veteranic"
 	trade_goods="stone"
@@ -714,7 +714,7 @@
 }
 
 6580={ #Springhill
-	terrain="hills"
+	terrain="mountain"
 	culture="maritimer"
 	religion="veteranic"
 	trade_goods="stone"
@@ -740,7 +740,7 @@
 }
 
 6582={ #Parrsboro
-	terrain="hills"
+	terrain="mountain"
 	culture="maritimer"
 	religion="veteranic"
 	trade_goods="salt"

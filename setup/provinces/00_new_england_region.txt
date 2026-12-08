@@ -25,7 +25,7 @@
 }
 
 3={ #Caratunk
-	terrain="impassable_terrain"
+	terrain="hills"
 	culture="nouvelle_angleterrais"
 	religion="gothic"
 	trade_goods="bodark"
@@ -168,7 +168,7 @@
 }
 
 1071={ #Hatfield
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="precious_metals"
@@ -194,7 +194,7 @@
 }
 
 1073={ #Amherst
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="unitarian_universialism"
 	trade_goods="cattle"
@@ -580,7 +580,7 @@
 }
 
 2906={ #Huntington
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="horses"
@@ -593,7 +593,7 @@
 }
 
 2907={ #Chicopee
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="maize"
@@ -671,7 +671,7 @@
 }
 
 3486={ #Gardner
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="unitarian_universialism"
 	trade_goods="maize"
@@ -697,7 +697,7 @@
 }
 
 4179={ #Hartford
-	terrain="hills"
+	terrain="mountain"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="precious_metals"
@@ -924,7 +924,7 @@
 }
 
 6124={ #Franklin
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="wood"
@@ -937,7 +937,7 @@
 }
 
 6125={ #Lebanon
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="vegetables"
@@ -1243,7 +1243,7 @@
 }
 
 7764={ #Peterborough
-	terrain="forest"
+	terrain="hills"
 	culture="vermonter"
 	religion="gothic"
 	trade_goods="bodark"

@@ -265,7 +265,7 @@
 }
 
 5274={ #Bowling Green
-	terrain="plains"
+	terrain="forest"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="honey"
@@ -363,7 +363,7 @@
 }
 
 6629={ #Defiance
-	terrain="plains"
+	terrain="marsh"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="grain"
@@ -379,7 +379,7 @@
 }
 
 6630={ #Napoleon
-	terrain="plains"
+	terrain="marsh"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="vegetables"
@@ -411,7 +411,7 @@
 }
 
 6632={ #Findlay
-	terrain="plains"
+	terrain="marsh"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="earthware"
@@ -672,7 +672,7 @@
 }
 
 8744={ #Wauseon
-	terrain="plains"
+	terrain="forest"
 	culture="motowner"
 	religion="promethean"
 	trade_goods="maize"
@@ -800,7 +800,7 @@
 }
 
 9171={ #Bellefontaine
-	terrain="plains"
+	terrain="forest"
 	culture="buckeye"
 	religion="promethean"
 	trade_goods="vegetables"

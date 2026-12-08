@@ -297,7 +297,7 @@
 }
 
 4983={ #Clarion
-	terrain="forest"
+	terrain="hills"
 	culture="yinzic"
 	religion="sustainablist"
 	trade_goods="vegetables"
@@ -707,7 +707,7 @@
 }
 
 11646={ #Oil City
-	terrain="forest"
+	terrain="hills"
 	culture="yinzic"
 	religion="promethean"
 	trade_goods="beer"

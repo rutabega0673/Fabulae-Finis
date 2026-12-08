@@ -2882,6 +2882,54 @@
 				Zelia Zelma Zenia Zolena
 			}
 		}
+		hoosier = {
+			male_names = {
+				Aaron Abraham Adam Albert Aldred Alfred Allen Alonzo Alvin Ansel Anthony Archie Arthur Austin
+				Benjamin Benton Bernard Boaz Bowen
+				Caleb Calvin Carl Carlton Clark Clelland Clemens Clifford Clinton Clyde Cole Conrad Cyrus
+				Dale Daniel David Delmar Dennis Denny Donald Dutch
+				Earl Edward Edwin Elliott Elwood Emmett Emrick Eric Errett Eugene
+				Fernandus Fielding Frank Franklin Fred
+				Garfield Gary George Grant Greyson
+				Harrison Harry Henry Herbert Herman Hezlep Howard Hugo
+				Ira Isaac
+				James Jeffrey Jeremy Jonathan Joseph
+				Keller Kurt Kyaw Kyle
+				Landon Leo Leonard Lewis Lincoln Luke
+				Mack Mark Martin Matthew Meinrad Menno Michael Milo Milton Monroe Morris
+				Nathan Noah Norman
+				Oliver Orlo Orville Otis Owen
+				Paul Radley Ralph Randall Raymond Rex Richard Robert Rodrick Roger Russell Ryan
+				Samuel Schuyler Scott Sherman Steve Stuart
+				Thomas Thurman Tippecanoe Tyler
+				Vetch
+				Waldo Wallace Walter Warren Wayman Wayne Wilbur Willis Winfield
+			}
+			female_names = {
+				Alice Amanda Amy Andrea Angela Ann Ashley
+				Beatrice Becky Bethany Beulah Brandyn Bridget
+				Caroline Carrie Cecile Cindy Claire Colette Colleen Constance Cosette Cynthia
+				Daisy Doris Dorothy
+				Edith Edna Eleanor Elizabeth Ellen Elva Emily Emma Ethel
+				Fay Fern Florence Frances
+				Geneva Geraldine Gladys Grace
+				Hannah Heather Holly
+				Irene Isabel
+				Jane Jenna Jennifer Joetta Judith
+				Katherine Kathleen Kimberly
+				Lauren Linda Lola Louise
+				Madonna Margaret Marianne Marjorie Martha Mary Maude Maureen Megan Meredith Mia Michelle Monica Myra
+				Nancy Nicole
+				Olena
+				Pamela Patricia Penelope Phyllis
+				Roberta Rose Rowena Ruth Ruthanna
+				Sally Sarah Selma Sharon Sheila Shirley Susan Sylvia
+				Thelma
+				Vernice Victoria Violet Virginia
+				Wanita Wilella Wilma Winnifred
+				Zeola
+			}
+		}
 		#driftlander = {}
 	}
 	

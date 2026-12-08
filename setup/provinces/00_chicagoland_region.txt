@@ -37,7 +37,7 @@
 }
 
 224={ #Gilman
-	terrain="plains"
+	terrain="forest"
 	culture="chicagoan"
 	religion="catholic"
 	trade_goods="horses"
@@ -94,7 +94,7 @@
 }
 
 267={ #Monticello
-	terrain="plains"
+	terrain="forest"
 	culture="hoosier"
 	religion="catholic"
 	trade_goods="cattle"
@@ -132,7 +132,7 @@
 }
 
 269={ #Fowler
-	terrain="plains"
+	terrain="forest"
 	culture="hoosier"
 	religion="catholic"
 	trade_goods="beer"

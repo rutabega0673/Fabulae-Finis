@@ -360,7 +360,7 @@
 }
 
 5493={ #Noxen
-	terrain="hills"
+	terrain="mountain"
 	culture="susquehannan"
 	religion="rosicrucian"
 	trade_goods="wild_game"
