@@ -99,29 +99,25 @@ NCamera = {
     SCROLL_SPEED = 0.045 # higher values = faster camera. NOTE that this is tweakables from settings as well!
     ZOOM_RATE = 0.2 # Zoom when right-mouse down
 	#						0	 1 	 2	 3	 4	 5	 6	 7	 8	  9	  10   11	12	 13	  14   15	16	 17
-    ZOOM_STEPS = { 			52 77 103 142 194 258 335 439 568 723 903 1110 1342 1574 1806 2065 2323 2581 }	# Zoom steps
-
-    # TERRAIN PAINTING zoom steps
-    #ZOOM_STEPS = { 			30 40 60 142 194 258 335 439 568 723 903 1110 1342 1574 1806 2065 2323 2581 }
-    
+    ZOOM_STEPS = { 			100 150 200 275 375 500 650 850 1100 1400 1750 2150 2600 3050 3500 4000 4500 5000 }	# Zoom steps
     ZOOM_STEPS_TILT 	= { 40  40  45  50  55  60  65  70   72   73  78    80   85   85   85   85   85   85 }	# Zoom steps
-	ZOOM_STEPS_MIN_TILT = { 37  30  35  35  34  36  38  40   42   44  50    50   50   50   50   50   50   50 } #TI - Moved up lowest tilt so you can't clip into surround mask
+	ZOOM_STEPS_MIN_TILT = { 30  30  35  35  34  36  38  40   42   44  50    50   50   50   50   50   50   50 }
 	ZOOM_STEPS_MAX_TILT = { 89  89  89  89  89  89  89  89   89   89  89    83   89   89   89   89   89   89 }
 
 #	Zoom before mountain issue
 #   ZOOM_STEPS = 		{ 50 100 150 200 275 375 500 650 850 1100 1400 1750 2150 2600 3050 3500 4000 4500 5000 }	# Zoom steps
 #   ZOOM_STEPS_TILT	=	{ 30  35  40  45  50  55  60  65  70   72   73  78    80   85   85   85   85   85   85 }	# Zoom steps
-
+	
 
     MAX_PAN_TO_ZOOM_STEP = 3							# The camera will lower to this height (but only if above it) when panning to characters/provinces etc.
-    START_LOOK_AT = { 2273 0 2034 }		# Cincinnati			 Initial look at (X/Y)
-
+    START_LOOK_AT = { 1720.7 0 2385.5 }					# Initial look at (X/Y)
+    
     # Debug defines
     DEBUG_GAMEPAD_LOWSPEED 		= 25.0
     DEBUG_GAMEPAD_NORMALSPEED 	= 100.0
     DEBUG_GAMEPAD_HIGHSPEED 	= 300.0
     DEBUG_GAMEPAD_SENSITIVITY 	= 2.0
-
+	
 	# world projection faky stuff
 	# The map projection is a bit freaky and there is no point that can make a good substitute for a north pole
 	# So what we do is that we decide two imaginary north poles, one that we use in europe, and one in india, roughly
@@ -270,24 +266,24 @@ NWater = {
 
 
 NUnitGraphics = {
-	UNIT_MOVEMENT_SPEED = 22.0
+	UNIT_MOVEMENT_SPEED = 42.0
 	UNIT_TURN_SPEED = 3.0
 	UNIT_MAX_DAYS_IN_WRONG_PROVINCE = 8	# for how many days the units are allowed to be displayed in a previous province during movement animations
 	UNIT_ICON_SHORT_VARIANT_AT_ZOOM_STEP = 4
 	#							 0	  1    2	3	 4	  5	   6    7	 8	  9   10   11	12	 13	  14   15	16	 17   18
 	#UNIT_SCALE_PER_ZOOM_STEP = 	{ 1.1  1.2  1.4  1.6 	1.8  2.0  2.5  3.5  4.0  4.5  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0 }	#0 will hide the unit model
 	#UNIT_SCALE_PER_ZOOM_STEP = 	{ 0.6 0.75  0.9	1.1  1.4  1.6  1.8  1.8  1  0.5  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0	}	#0 will hide the unit model								#1x Size
-	UNIT_SCALE_PER_ZOOM_STEP = 		{ 0.258 0.290 0.348 0.426 0.516 0.516 0.516 0.258 0.206 0.129  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0	}	#0 will hide the unit model				#2x Size
+	UNIT_SCALE_PER_ZOOM_STEP = 		{ 0.5 0.5625  0.675	0.825  1.0  1.0  1.0  0.5  0.4  0.25  0.0  0.0  0.0  0.0  0.0  0.0  0.0  0.0	}	#0 will hide the unit model				#2x Size
 	UNIT_RIVER_SCALE = 0.5 # Applied on top of UNIT_SCALE_PER_ZOOM_STEP
 	UNIT_MAP_MARKER_MAP_PIXELS_SOUTH = 2	# The unit map marker (# of troops, etc.) will be positioned as if it was this many pixels on the map south of where the unit is standing
-
+	
 	UNIT_LEVY_TAG = "_levy_"
 	UNIT_LEGION_TAG = "_legion_"
-}
+}		
 
 
 NMapName = {
-	NAME_DRAW_DISTANCE = 2065.0		# Remove province names beyond this distance
+	NAME_DRAW_DISTANCE = 4000.0		# Remove province names beyond this distance
 	NAME_FONT_NAME = { "map_province_name_font" "map_state_name_font" "map_country_name_font" }		# Font used for drawing the map names
 	NAME_FONT_SIZE = 60			# Font size used for drawing the map names
 	FADE_RATE = 3.0					# How fast names fade in/out
@@ -450,9 +446,9 @@ NMapGraphics = {
 
 NCities = {
 	#Select a province and use the "Cities.DrawDebugLines" for easy tweaking
-	GRID_SCALE = 0.9			#small scales will cause uneven distribution of base score for cells. Values <= sqrt(2) will cause some cells to get 0 base score
-	MESH_SCALE = 0.4		#scale all meshes by this
-
+	GRID_SCALE = 1.7			#small scales will cause uneven distribution of base score for cells. Values <= sqrt(2) will cause some cells to get 0 base score
+	MESH_SCALE = 0.7		#scale all meshes by this
+	
 	CELL_SCORE_BASE = 1.0					# A cell that is 100% within the province will get the full base score. A cell outside the province will get 0. A 50/50 cell will get approximately half base score.
 	CELL_SCORE_UNDER_WATER_PENALTY = 0.5	# penalty per depth-units under water. Added for each corner of the cell
 	CELL_SCORE_SLOPE_MIN = 0.1 				# amount of slope allowed before penalty kicks in. value corresponds to the slope's 'k' in f(x)=kx+m
