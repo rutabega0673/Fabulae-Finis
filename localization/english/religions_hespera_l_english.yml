@@ -90,6 +90,9 @@
 
  hoodoo:0 "Hoodoo"
  desc_hoodoo:0 "Hoodoo is a collection of magical traditions and folk beliefs which combine West and Central African theology with Abrahamic elements. Often flexible, Hoodoo is extremely decentralized and subject to little in the way of orthodoxy, however the faith is unified in its reverence for John the Conqueror, a legendary hero whose namesake plant is ubiquitous within Hoodoo 'rootwork' or magic. Additionally, Hoodoo is often practiced in tandem or with heavy influences from Christianity. Ancestral spirits and their veneration is a primary element of Hoodoo practices, with the continuity and connection that the living have with their deceased forebearers playing a large role in how the faithful define themselves."
+
+ santeria:0 "Santeria"
+ desc_santeria:0 "Santería Lucumí, or Regla de Ocha, is an Afro-Cuban religion that can be traced back to the Yoruba people of West Africa. Believers worship God in three aspects: Olodumaré the Creator, Olorún, who manifests as the Sun, and Olofi, who directly communicates with the Orishas - or 'Saints' and delivers them their aché, the powerful energy of divine agency and destiny. Because God is distant, Santeros propitiate the Orishas, who give advice and proscribe behaviors to help people live correctly and fulfill their aché."
  
  ## Vernacular ## 
  revelationist:0 "Revelationist"
@@ -292,6 +295,10 @@
  ## Souveraignist ##
  souveraignist:0 "Souveraignist"
  desc_souveraignist:0 "Quebec has a long and storied history of struggle against the oppression of both state and church, and has accordingly been the birthplace of many a movement both secular and spiritual that seeks to fight these oppressive forces and strip them of their power. Though the nature of these movements has varied from movement to movement and even from adherent to adherent, all Souveraignists will fight to protect their own from those who would seek to oppress them, and return power of all sorts to those who are most deserving of it."
+
+ ## Divina Patriota ##
+ juliano:0 "Juliano"
+ desc_juliano:0 "Though God may have created the world and ordained justice and freedom, it is the duty of humanity to pursue it for themselves. The Juliano Movement regards itself as the front line in the campaign against the oppressors and enemies of the people, led by the examples of the Old Heroes. Preserving and glorifying the tales of the Heroes' actions in grand holy songs, the principles of freedom, justice, and sacrifice for the sake of the community are held as sacred. Juliano communities are highly militaristic - both to defend themselves from the enemies which surround them, and to quench their eternal thirst to spread the gospel of emancipation outwards."
 
  ## New Pantheon Categories ##
  religion_category_founders:0 "Founder"

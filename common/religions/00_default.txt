@@ -392,7 +392,7 @@ sustainablist = { # Sustainablist
 	sacrifice_sound = "event:/SFX/UI/Religion/sfx_ui_religion_generic_sacrifice"
 }
 ## Afro-Diasporic ##
-vodou = { # Vodou - Louisiana
+vodou = { # Vodou - Louisiana + Haiti
 	color = rgb { 159 98 22 }
 	modifier = {
 		global_population_growth = 0.03
@@ -409,6 +409,17 @@ hoodoo = { # Hoodoo
 		global_pop_promotion_speed_modifier = 0.20
 		global_slaves_happyness = 0.04
 		call_omen_cost_modifier = 0.15
+	}
+	religion_category = pantheon
+	sacrifice_icon = sacrifice_incense
+	sacrifice_sound = "event:/SFX/UI/Religion/sfx_ui_religion_generic_sacrifice"
+}
+santeria = { # Santeria
+	color = rgb { 153 191 0 }
+	modifier = {
+		global_slaves_output = 0.08
+		happiness_for_same_culture_modifier = 0.03
+		global_nobles_happyness = -0.05
 	}
 	religion_category = pantheon
 	sacrifice_icon = sacrifice_incense
@@ -1033,7 +1044,6 @@ souveraignist = { # Souveraignist
 	sacrifice_icon = sacrifice_incense
 	sacrifice_sound = "event:/SFX/UI/Religion/sfx_ui_religion_generic_sacrifice"
 }
-
 ## Hinduism ##
 hindu = { # Hinduism
 	color = hsv { 0.05 1 0.9 }
@@ -1041,6 +1051,18 @@ hindu = { # Hinduism
 		global_goods_from_slaves = -1
 		global_nobles_output = 0.05
 		global_pop_promotion_speed_modifier = -0.5
+	}
+	religion_category = pantheon
+	sacrifice_icon = sacrifice_incense
+	sacrifice_sound = "event:/SFX/UI/Religion/sfx_ui_religion_generic_sacrifice"
+}
+## Divina Patriota ##
+juliano = { # Juliano
+	color = rgb { 37 160 245 }
+	modifier = { 
+		discipline = 0.03
+		land_unit_attrition = -0.05
+		fort_maintenance_cost = 0.15
 	}
 	religion_category = pantheon
 	sacrifice_icon = sacrifice_incense
