@@ -289,20 +289,30 @@
 	terrain="plains"
 	culture="bayfolk"
 	religion="gothic"
-	trade_goods="maize"
-	civilization_value=16
+	trade_goods="stone"
+	civilization_value=19
 	barbarian_power=0
-	province_rank="settlement"
+	province_rank="city"
 	citizen={
 		amount=2
 	}
+	citizen={
+		culture="nouvelle_angleterrais"
+		amount=1
+	}
 	freemen={
+		culture="nouvelle_angleterrais"
+		amount=2
+	}
+	freemen={
+		religion="americanist"
 		amount=2
 	}
 	tribesmen={
 		amount=2
 	}
 	tribesmen={
+		culture="nouvelle_angleterrais"
 		religion="catholic"
 		amount=2
 	}
@@ -387,11 +397,21 @@
 	culture="bayfolk"
 	religion="gothic"
 	trade_goods="cloth"
-	civilization_value=10
+	civilization_value=20
 	barbarian_power=0
-	province_rank="settlement"
+	province_rank="city"
+	citizen={
+		amount=2
+	}
+	freemen={
+		amount=3
+	}
+	slaves={
+		religion="americanist"
+		amount=4
+	}
 	tribesmen={
-		amount=1
+		amount=4
 	}
 }
 
@@ -400,11 +420,18 @@
 	culture="bayfolk"
 	religion="gothic"
 	trade_goods="maize"
-	civilization_value=10
+	civilization_value=16
 	barbarian_power=0
 	province_rank="settlement"
-	tribesmen={
+	freemen={
 		amount=1
+	}
+	slaves={
+		religion="americanist"
+		amount=4
+	}
+	tribesmen={
+		amount=4
 	}
 }
 
@@ -412,12 +439,27 @@
 	terrain="farmland"
 	culture="bayfolk"
 	religion="gothic"
-	trade_goods="shells"
-	civilization_value=10
+	trade_goods="marble"
+	civilization_value=18
 	barbarian_power=0
 	province_rank="settlement"
-	tribesmen={
+	citizen={
+		amount=2
+	}
+	freemen={
+		religion="americanist"
+		amount=2
+	}
+	slaves={
+		culture="nouvelle_angleterrais"
 		amount=1
+	}
+	slaves={
+		culture="wampanoag"
+		amount=1
+	}
+	tribesmen={
+		amount=2
 	}
 }
 
@@ -429,7 +471,19 @@
 	civilization_value=10
 	barbarian_power=0
 	province_rank="settlement"
+	freemen={
+		amount=2
+	}
 	tribesmen={
+		culture="bayfolk"
+		amount=2
+	}
+	tribesmen={
+		amount=5
+	}
+	slaves={
+		culture="bayfolk"
+		religion="catholic"
 		amount=1
 	}
 }
@@ -439,11 +493,15 @@
 	culture="bayfolk"
 	religion="gothic"
 	trade_goods="fish"
-	civilization_value=10
+	civilization_value=7
 	barbarian_power=0
 	province_rank="settlement"
-	tribesmen={
+	freemen={
+		culture="wampanoag"
 		amount=1
+	}
+	tribesmen={
+		amount=4
 	}
 }
 
@@ -532,11 +590,30 @@
 	culture="vermonter"
 	religion="ursuline"
 	trade_goods="horses"
-	civilization_value=10
+	civilization_value=21
 	barbarian_power=0
-	province_rank="settlement"
-	tribesmen={
+	province_rank="city"
+	nobles={
+		religion="gothic"
+		amount=2
+	}
+	nobles={
+		culture="nouvelle_angleterrais"
 		amount=1
+	}
+	citizen={
+		religion="gothic"
+		amount=1
+	}
+	citizen={
+		culture="nouvelle_angleterrais"
+		amount=1
+	}
+	freemen={
+		amount=4
+	}
+	slaves={
+		amount=3
 	}
 }
 
@@ -545,11 +622,15 @@
 	culture="vermonter"
 	religion="ursuline"
 	trade_goods="woad"
-	civilization_value=10
+	civilization_value=7
 	barbarian_power=0
 	province_rank="settlement"
+	slaves={
+		culture="nouvelle_angleterrais"
+		amount=2
+	}
 	tribesmen={
-		amount=1
+		amount=4
 	}
 }
 
@@ -997,8 +1078,15 @@
 		religion="americanist"
 		amount=2
 	}
+	citizen={
+		amount=1
+	}
 	freemen={
-		amount=4
+		amount=3
+	}
+	freemen={
+		culture="nouvelle_angleterrais"
+		amount=2
 	}
 	slaves={
 		religion="gothic"
@@ -1084,6 +1172,10 @@
 	freemen={
 		amount=4
 	}
+	freemen={
+		culture="nouvelle_angleterrais"
+		amount=2
+	}
 	tribesmen={
 		amount=4
 	}
@@ -1106,9 +1198,15 @@
 	culture="bayfolk"
 	religion="gothic"
 	trade_goods="tobacco"
-	civilization_value=18
+	civilization_value=21
 	barbarian_power=0
-	province_rank="settlement"
+	province_rank="city"
+	citizen={
+		amount=4
+	}
+	freemen={
+		amount=1
+	}
 	freemen={
 		religion="americanist"
 		amount=2
@@ -1121,7 +1219,7 @@
 		amount=4
 	}
 	slaves={
-		amount=2
+		amount=3
 	}
 }
 
@@ -1195,11 +1293,32 @@
 	culture="bayfolk"
 	religion="unitarian_universialism"
 	trade_goods="honey"
-	civilization_value=10
+	civilization_value=24
 	barbarian_power=0
-	province_rank="settlement"
-	tribesmen={
+	province_rank="city"
+	nobles={
 		amount=1
+	}
+	citizen={
+		amount=2
+	}
+	freemen={
+		amount=2
+	}
+	freemen={
+		religion="americanist"
+		amount=4
+	}
+	freemen={
+		culture="nouvelle_angleterrais"
+		amount=2
+	}
+	slaves={
+		amount=5
+	}
+	tribesmen={
+		religion="gothic"
+		amount=3
 	}
 }
 
@@ -1207,11 +1326,25 @@
 	terrain="forest"
 	culture="bayfolk"
 	religion="unitarian_universialism"
-	trade_goods="grain"
-	civilization_value=10
+	trade_goods="cloth"
+	civilization_value=23
 	barbarian_power=0
-	province_rank="settlement"
+	province_rank="city"
+	nobles={
+		amount=3
+	}
+	citizen={
+		amount=3
+	}
+	freemen={
+		religion="americanist"
+		amount=2
+	}
+	slaves={
+		amount=5
+	}
 	tribesmen={
+		religion="gothic"
 		amount=1
 	}
 }
@@ -1221,11 +1354,21 @@
 	culture="bayfolk"
 	religion="gothic"
 	trade_goods="maple"
-	civilization_value=10
+	civilization_value=17
 	barbarian_power=0
 	province_rank="settlement"
-	tribesmen={
+	freemen={
+		religion="americanist"
+		amount=2
+	}
+	freemen={
 		amount=1
+	}
+	slaves={
+		amount=3
+	}
+	tribesmen={
+		amount=4
 	}
 }
 

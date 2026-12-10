@@ -1290,6 +1290,10 @@
 		amount=2
 	}
 	slaves={
+		culture="lenape"
+		amount=1
+	}
+	slaves={
 		amount=10
 	}
 	holy_site=omen_founders
