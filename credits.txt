@@ -1,4 +1,4 @@
-HEAD DEV
+LEAD DEV
 rutabega6
 
 DEV TEAM
@@ -6,6 +6,7 @@ Izn
 Chopped Strawberries
 Thakia
 Haghog
+Pureon
 
 OTHER IMPERATOR MODS 
 Invictus 
@@ -13,8 +14,9 @@ Terra Indomita
 Gift of the Nile
 Imperatrix: Victoria
 
+Ate Ck2 (Fan Fork) Dev Team
 
-AtE CK3 Dev Team 
+AtE Ck3 Dev Team 
 
 New Era, New World for some culture namelists
 
