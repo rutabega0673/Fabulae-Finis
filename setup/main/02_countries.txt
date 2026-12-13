@@ -295,6 +295,7 @@ country = {
 			primary_culture = motowner
 			religion = promethean
 			capital = 571
+			family = 20
 
 			technology={
 				military_tech={ level=2 progress=0 }
@@ -1205,7 +1206,7 @@ country = {
 			}
 
 			own_control_core = {
-				4201 4202 3275 11946 5352 3274 5453 3140 11945 6613 3141 9491 
+				4201 4202 3275 11946 5352 3274 5453 3140 11945 6613 3141 9491 5353
 			}
 		}
 		CIN = { # Cincinatti

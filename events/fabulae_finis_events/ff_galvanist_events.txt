@@ -1,0 +1,148 @@
+﻿namespace = ff_galvanist_event
+
+ff_galvanist_event.1 = { # Formation of Galvanism
+	type = country_event
+	title = "ff_galvanist_event_1"
+	desc = "ff_galvanist_event_1_desc"
+	
+	left_portrait = current_ruler
+	
+	picture = event_noble_city_soldiers_civilians
+	
+	fire_only_once = yes
+
+	trigger = {
+		OR = {
+			current_date = 2346.8.26
+			religion = promethean
+		}
+	}
+	
+	option = { #Early conversion option
+		name = "ff_galvanist_event_1.a"
+		custom_tooltip = "galvanist_event_1_a_tt"
+		add_political_influence = -100
+		add_stability = -10
+		set_country_religion = galvanist
+		#change_government = aristocratic_republic
+		current_ruler = {
+		if = {
+			limit = {
+				NOT = { has_religion = galvanist }
+			}
+			set_character_religion = galvanist
+		}
+	}
+	hidden_effect = {
+		every_character = {
+			limit = { NOT = { has_same_religion_as = employer.current_ruler } }
+			add_loyalty = national_conversion_l
+		}
+		current_ruler.family = {
+			every_family_member = {
+				limit = {
+					employer = ROOT
+					loyalty >= 60
+					NOT = { has_religion = galvanist }
+				}
+				set_character_religion = galvanist
+			}
+		}
+		every_owned_province = {
+				every_pops_in_province = {
+					random_list = {
+						70 = { }
+						30 = { set_pop_religion = galvanist }
+				}
+			}
+		}
+		trigger_event = { 
+			id = ff_galvanist_event.2
+			days = 1
+		}
+	}
+		add_country_modifier = {
+			name = "galvanizing_action"
+			duration = 3650
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+	
+	option = { #Leave them be
+		name = "ff_galvanist_event_1.b"
+		custom_tooltip = "galvanist_event_1_b_tt"
+		add_stability_effect = yes
+		add_country_modifier = {
+			name = "galvanizing_action_ignored"
+			duration = 3650
+		}
+		hidden_effect = {
+
+		every_owned_province = {
+				every_pops_in_province = {
+					random_list = {
+						75 = { }
+						25 = { set_pop_religion = galvanist }
+				}
+			}
+		}
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+	option = { #Suppress them
+		name = "ff_galvanist_event_1.c"
+		custom_tooltip = "galvanist_event_1_c_tt"
+		add_country_modifier = {
+			name = "galvanizing_action_suppressed"
+			duration = 3650
+		}
+		hidden_effect = {
+		every_owned_province = {
+				every_pops_in_province = {
+					random_list = {
+						95 = { }
+						15 = { set_pop_religion = galvanist }
+				}
+			}
+		}
+	}
+	}  
+}
+
+ff_galvanist_event.2 = { # Galvanist Governance
+	type = country_event
+	title = "ff_galvanist_event_2"
+	desc = "ff_galvanist_event_2_desc"
+	
+	left_portrait = current_ruler
+	
+	picture = Event_roman_senate_speaks
+	
+	fire_only_once = yes
+
+	option = { # Monarchy option
+		name = "ff_galvanist_event_2.a"
+		add_stability = 10
+		change_government = aristocratic_monarchy
+		switch_government_type_event_clearup_effect = yes
+		add_country_modifier = {
+			name = aristocratic_fervor
+			duration = 3650
+		}
+	}
+
+	option = { # Republic option
+		name = "ff_galvanist_event_2.b"
+		add_stability = 5
+		change_government = aristocratic_republic
+		switch_government_type_event_clearup_effect = yes
+		add_country_modifier = {
+			name = republican_fervor
+			duration = 3650
+		}
+	}
+}

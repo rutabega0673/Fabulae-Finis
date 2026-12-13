@@ -142,5 +142,12 @@ family={
 			prestige=350
 			color = 3
 		}
+		20 = {
+			key = "Ruddiman"
+			owner=MIC
+			culture=motowner
+			prestige=350
+			color = 2
+		}
 	}
 }
