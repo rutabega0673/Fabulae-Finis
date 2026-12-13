@@ -1,7 +1,7 @@
 ﻿l_english:
  
- ff_galvanist_event_1:0 "A Spectre Haunting the Rust Belt"
- ff_galvanist_event_1_desc:0 "All across the realms of the Rust Belt, peasants, workers, and common people are starting to unite under a new religous movement, under the 'Galvanizing Assembly'. These 'Proletarians', or 'Galvanists' as they have become to be known are preaching a system in which the strict rules and regulations created by the Titans of old. They eschew the current Titan-Kings, calling them tyrants and abusers of Industry, using its power for themselves, rather than for the benefit of Industrial society. Even in our capital of [ROOT.GetCountry.GetCapital.GetName], this movement has gained ground.\n\nAre we to accept these new teachings, or condemn them?"
+ ff_galvanist_event_1:0 "A Spectre Haunting the Developed World"
+ ff_galvanist_event_1_desc:0 "All across the realms of the Developed World, peasants, workers, and common people are starting to unite under a new religous movement, under the 'Galvanizing Assembly'. These 'Galvanists' as they call themselves, preach the dangerous heresy that the Titan-Kings are little more than Robber Barons, taking the powers of Industry for themselves. They believe that society must be governed by the strict rules, regulations, and rituals laid out by ancient Titans.... Even in our capital of [ROOT.GetCountry.GetCapital.GetName], this movement has gained ground.\n\nAre we to accept these new teachings, or condemn them?"
  ff_galvanist_event_1.a:0 "We will accept the teachings of the Galvanizing Assembly."
  galvanist_event_1_a_tt:0 "30% of our pops will convert to #Y Galvanist#!"
  ff_galvanist_event_1.b:0 "This is a religious fad, it will fizzle out in due time."
@@ -16,3 +16,10 @@
  ff_galvanist_event_2_desc:0 "The establishment of the Galvanizing Unions in [ROOT.GetCountry.GetName] has been met with much approval, both from the aristocracy and commoners alike. The old system of doing things, rooted in Prometheanism, is clearly no longer adequate. There are now two factions among us - republicans, who seek to model our society after the great republican democracies of old, and those who believe that Industry is best kept in the hands of the nobility."
  ff_galvanist_event_2.a:0 "No longer a Titanate, but a monarchy we shall still be."
  ff_galvanist_event_2.b:0 "The Unions who protect Industry should be in charge!"
+
+ ff_galvanist_event_3:0 "Council of Toledo"
+ ff_galvanist_event_3_desc:0 "The success of the Mayday Revolutions, and the toppling of the oppressive Titanates have now culminated in the Council of Toldeo. Galvanist scholars from all over gather to debate the new Codex of Regulations, presided over by the brightest scholarly minds of the Steel Belt, and the newly established office of the Chief Engineer, the penultimate religious figure in the Galvanist world. With the tyranny of the Robber-Barons now vanquished, Industrial Society is finally free to pursue the ultimate goal of restoring Industry to the land. Indeed, this council marks such a monumental moment that some have taken it to signaling the dawn of a 'New Gilded Age'.\n\nDespite this newfound unity, two opposing factions have been emerged. One faction is led by Mack LeRoux, calling for a more diverse Developed World, with a myriad of Industrial Realms.  The other, led by Stanley Guin, call for a more united realm, with all pooling their strength together. The conflict between these two men will surely define the Developed World for years to come..."
+ ff_galvanist_event_3.a:0 "We place our lot with LeRoux."
+ ff_galvanist_event_3.b:0 "We place our lot with Guin."
+ new_gilded_age_mod:0 "The New Gilded Age"
+ desc_new_gilded_age_mod:0 ""

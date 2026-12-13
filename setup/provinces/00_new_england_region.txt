@@ -1204,6 +1204,10 @@
 	citizen={
 		amount=4
 	}
+	citizen={
+		culture="gaidheal"
+		amount=1
+	}
 	freemen={
 		amount=1
 	}

@@ -146,3 +146,80 @@ ff_galvanist_event.2 = { # Galvanist Governance
 		}
 	}
 }
+
+ff_galvanist_event.3 = { # Council of Toledo
+	type = country_event
+	title = "ff_galvanist_event_3"
+	desc = "ff_galvanist_event_3_desc"
+	
+	left_portrait = current_ruler
+	
+	goto_location = p:8743
+	
+	picture = event_crowd_speech_celebration
+
+	fire_only_once = yes
+
+	trigger = {
+		OR = {
+			is_ai = no
+			religion = galvanist
+			current_date = 2391.5.1
+		}
+	}
+
+	option = { 
+		name = "ff_galvanist_event_3.a"
+		add_stability = 10
+		add_country_modifier = {
+			name = new_gilded_age_mod
+			duration = 9125 #25 years
+		}
+		ROOT = { #Decentralized / LeRoux side
+			create_character = {
+				first_name = "Mack"
+				family_name = "LeRoux"
+				female = no 
+				culture = root.culture
+				religion = galvanist
+				age=28
+				no_traits = yes
+				no_stats = yes
+				add_zeal = 10
+				add_martial = 5
+				add_finesse = 8
+				add_charisma = 4
+				add_trait = scholar
+				add_trait = rash
+				save_scope_as = leroux_hof_scope
+			}
+		}
+	}
+	option = { # Centralized / Guin side
+		name = "ff_galvanist_event_3.b"
+		add_stability = 10
+		add_country_modifier = {
+			name = new_gilded_age_mod
+			duration = 9125 #25 years
+		}
+		ROOT = {
+			create_character = {
+				first_name = "Stanley"
+				family_name = "Guin"
+				female = no 
+				culture = root.culture
+				religion = galvanist
+				age=42
+				no_traits = yes
+				no_stats = yes
+				add_zeal = 8
+				add_martial = 5
+				add_finesse = 6
+				add_charisma = 9
+				add_trait = stubborn
+				add_trait = wise
+				save_scope_as = guin_hof_scope
+			}
+		}
+	}
+}
