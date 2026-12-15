@@ -930,6 +930,7 @@ country = {
 			primary_culture = michigander
 			religion = promethean
 			capital = 962
+			family = 22
 
 			technology={
 				military_tech={ level=2 progress=0 }
@@ -948,6 +949,7 @@ country = {
 			primary_culture = hollander
 			religion = promethean
 			capital = 5991
+			family = 21
 
 			technology={
 				military_tech={ level=2 progress=0 }

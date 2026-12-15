@@ -149,5 +149,19 @@ family={
 			prestige=350
 			color = 2
 		}
+		21 = {
+			key = "Aeron"
+			owner=GRP
+			culture=hollander
+			prestige=150
+			color = 4
+		}
+		22 = {
+			key = "Doukem"
+			owner=MID
+			culture=michigander
+			prestige=150
+			color = 1
+		}
 	}
 }

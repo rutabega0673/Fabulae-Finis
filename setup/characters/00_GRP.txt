@@ -1,0 +1,24 @@
+﻿"GRP"={
+	country="GRP"
+	46={ 
+		first_name="Karel"
+		family = c:GRP.fam:Aeron
+		birth_date=2291.9.16
+		culture="hollander"
+		religion="promethean"
+		no_stats=yes
+		add_martial=2
+		add_charisma=6
+		add_finesse=9
+		add_zeal=3
+		no_traits=yes
+		add_trait="loving"
+		add_trait="gluttonous"
+		add_trait="arbitrary"
+		add_gold=300
+		add_popularity=35
+		c:GRP={
+			set_as_ruler=char:46
+		}
+	}
+}

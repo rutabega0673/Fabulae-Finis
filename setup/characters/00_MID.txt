@@ -1,0 +1,59 @@
+﻿"MID"={
+	country="MID"
+	48={ 
+		first_name="Anna"
+		family = c:MID.fam:Doukem
+		birth_date=2310.7.18
+		culture="michigander"
+		religion="promethean"
+		female=yes
+		father=char:47
+		no_stats=yes
+		add_martial=8
+		add_charisma=8
+		add_finesse=4
+		add_zeal=3
+		no_traits=yes
+		add_trait="eccentric"
+		add_trait="prominent"
+		add_trait="deceitful"
+		add_gold=300
+		add_popularity=50
+		c:MID = {
+			set_as_ruler = char:48
+		}
+	}
+	49={ 
+		first_name="Roy"
+		family = c:MID.fam:Doukem
+		birth_date=2312.2.15
+		culture="michigander"
+		religion="promethean"
+		father=char:47
+		no_stats=yes
+		add_martial=9
+		add_charisma=8
+		add_finesse=4
+		add_zeal=3
+		no_traits=yes
+		add_trait="tactician"
+		add_trait="rash"
+		add_trait="jealous"
+		add_gold=100
+		add_popularity=50
+	}
+	50={ 
+		first_name="Henry"
+		family = c:MID.fam:Doukem
+		birth_date=2330.12.13
+		culture="michigander"
+		religion="promethean"
+		father=char:49
+		no_stats=yes
+		add_martial=4
+		add_charisma=2
+		add_finesse=3
+		add_zeal=3
+		no_traits=yes
+	}
+}
