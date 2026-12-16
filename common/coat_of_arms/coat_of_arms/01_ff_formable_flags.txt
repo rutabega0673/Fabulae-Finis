@@ -862,3 +862,26 @@ WEST_FLORIDA_FLAG = { # West Florida
 		instance = { position = { 0.5 0.75 } scale = { 1.1 0.8 }  }
 	}
 }
+
+ATLANTICA_FLAG = { #Americanist design from At3
+	pattern = "pattern_solid.tga"
+	color1 = "navy_blue"
+	color2 = "navy_blue"
+	colored_emblem = {
+		texture = "ce_border_shield_compony.dds"
+		color1 = "atlantica_color"
+		color2 = "offwhite"
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_stars_13.dds"
+		color1 = "offwhite"
+		instance = { position = { 0.5 0.44 } scale = { 0.65 0.65 }  }
+	}
+	colored_emblem = {
+		texture = "ce_torch_02.dds"
+		color1 = "epirus_yellow"
+		color2 = "epirus_yellow"
+		instance = { position = { 0.5 0.44 } scale = { 0.35 0.35 }  }
+	}
+}

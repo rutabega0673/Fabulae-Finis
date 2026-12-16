@@ -3,6 +3,9 @@
 		
 		potential = {
 			num_of_cities >= 1
+			NOT = {
+				tag = HDD
+			}
 			OR = {
 				country_culture_group = yankee
 				capital_scope = {
@@ -17,7 +20,6 @@
 				num_of_cities >= 1
 			}
 			NOR = {
-					tag = HDD
 					is_tier_2_formable_trigger = yes
 					is_endgame_tag_trigger = yes
 				}

@@ -4,6 +4,9 @@
 	form_new_jersey = {
 	potential = {
 		num_of_cities >= 1
+		NOT = {
+			tag = PRI
+		}
 		OR = {
 			primary_culture = gothamite
 			primary_culture = youser
@@ -16,7 +19,6 @@
 			is_tier_2_formable_trigger = yes
 			is_endgame_tag_trigger = yes
 			has_variable = has_formed_new_jersey
-			tag = PRI
 		}
 	}
 	highlight = {

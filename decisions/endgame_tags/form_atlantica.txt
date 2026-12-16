@@ -1,0 +1,127 @@
+﻿country_decisions = {
+	
+	# Form Atlantica
+	form_atlantica = {
+		
+		potential = {
+			num_of_cities >= 1
+			OR = {
+				country_culture_group = yankee
+				country_culture_group = new_englander
+				country_culture_group = northeastern_woodlands
+				country_culture_group = native_virginian
+				primary_culture = yiddish
+				primary_culture = southron
+			}
+			NOT = {
+				has_variable = formed_atlantica
+				tag = PRI
+				tag = VIN
+			}
+		}
+		
+		highlight = {
+			scope:province = {
+				OR = {
+					province_id = 5068
+					province_id = 2004
+					province_id = 2003
+					province_id = 5486
+					province_id = 5766
+					province_id = 2812
+					province_id = 2003
+					province_id = 2004
+					province_id = 5485
+					province_id = 3184
+					province_id = 4077
+					province_id = 9588
+					province_id = 746
+					province_id = 481
+					province_id = 478
+					province_id = 3507
+					province_id = 6224
+					province_id = 6535
+					is_in_area = new_york_area
+				}
+			}
+		}
+		
+		allow = {
+			custom_tooltip = {
+				text = formable_not_atlantica_exists
+				NOT = {
+					any_country = {
+						tag = AT1
+					}
+				}
+			}
+			can_form_nation_trigger = yes
+			owns_or_subject_owns = 5068
+			owns_or_subject_owns = 2004
+			owns_or_subject_owns = 2003
+			owns_or_subject_owns = 5486
+			owns_or_subject_owns = 5766
+			owns_or_subject_owns = 2812
+			owns_or_subject_owns = 2003
+			owns_or_subject_owns = 2004
+			owns_or_subject_owns = 5485
+			owns_or_subject_owns = 3184
+			owns_or_subject_owns = 4077
+			owns_or_subject_owns = 9588
+			owns_or_subject_owns = 746
+			owns_or_subject_owns = 481
+			owns_or_subject_owns = 478
+			owns_or_subject_owns = 3507
+			owns_or_subject_owns = 6224
+			owns_or_subject_owns = 6535
+			owns_or_subject_owns_area = new_york_area
+		}
+		
+		
+		effect = {
+			custom_tooltip = "tier_3_formable_tooltip"
+			change_country_name = "ATLANTICA_NAME"
+			if = { limit = { is_tribal = yes} change_government = imperium tribal_formable_government_change_effect = yes }
+			else_if = { limit = { is_republic = yes } change_government = grand_republic switch_government_type_event_clearup_effect = yes }
+			else_if = { limit = { is_monarchy = yes } change_government = imperium switch_government_type_event_clearup_effect = yes }
+			current_ruler = {
+				add_trait = seadog
+			}
+			capital_scope = {
+				capital_formable_large_effect = yes
+				formable_capital_modifier_large_effect = yes
+			}
+			add_country_modifier = {
+				name = formable_country_huge_modifier
+				duration = 7600
+			}
+			if = {
+				limit = { is_tribal = yes }
+				add_country_modifier = {
+					name = civilized_tribe
+					duration = 5475
+				}
+			}
+			add_5_free_province_investments = yes
+			hidden_effect = {
+				set_variable = formed_atlantica
+				change_country_color = "atlantica_color"
+				change_country_tag = OLD
+				change_country_adjective = "ATLANTICA_ADJECTIVE"
+				change_country_flag = ATLANTICA_FLAG
+			}
+			custom_tooltip = "form_atlantica_claims_tooltip"
+			hidden_effect = {
+				region:atlantica_region = { formable_region_province_effect = yes }
+				region:new_england_region = { formable_region_province_effect = yes }
+				region:virginia_region = { formable_region_province_effect = yes }
+			}
+		}
+		
+		ai_will_do = {
+			base = 1
+		}
+	}
+
+} 
+

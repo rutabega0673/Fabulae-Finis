@@ -200,6 +200,13 @@
  WEST_FLORIDA_ADJECTIVE_FRENCH:0 "Lwès Floridiais"
  WEST_FLORIDA_NAME:0 "West Florida"
  WEST_FLORIDA_ADJECTIVE:0 "West Floridian"
+
+ form_atlantica:0 "Unite the Atlantic Coast"
+ form_atlantica_desc:0 "Forming the core of Old America, Atlantica contains some of the most historic cities in the entire continent. Her vast riches could lay the foundations for a truly mighty realm."
+ formable_not_atlantica_exists:0 "#Y Atlantica#! does not exist."
+ ATLANTICA_NAME:0 "Atlantica"
+ ATLANTICA_ADJECTIVE:0 "Atlantican"
+ form_atlantica_claims_tooltip:0 "#Y Atlantica#! will get claims on the regions of #Y Old Dominion#!, #Y Atlantica#!, and #Y New England#!."
  
 
  ## Formable Events ##
