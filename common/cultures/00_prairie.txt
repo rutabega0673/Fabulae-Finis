@@ -42,8 +42,6 @@
 		preiryansky = {} 
 		sztyeppefuto = {} #Hungarians
 		bandarikjamenn = {} #Icelandic Americans
-		svenskamerikaner = {} #Swedish Americans (Rutabega larpfest)
-		norskamerikanere = {} #Norwegian Americans
 		manitobain = { #French Speaking Manitobans (not Metis)
 			male_names = {
 				Ad_e_act_lard Adolphe Adrien Aim_e_act_ Alain Albert Alcide Alden Alfred Alton Andr_e_act_ Arthur Augustule Aur_e_grv_le Azaire

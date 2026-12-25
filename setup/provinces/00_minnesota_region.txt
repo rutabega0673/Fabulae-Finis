@@ -1,7 +1,7 @@
 ﻿68={ #Willmar
 	terrain="plains"
 	culture="minnesotan"
-	religion="catholic"
+	religion="lutheran"
 	trade_goods="tubers"
 	civilization_value=9
 	barbarian_power=0
@@ -14,7 +14,7 @@
 69={ #Mde Iyedan
 	terrain="plains"
 	culture="minnesotan"
-	religion="catholic"
+	religion="lutheran"
 	trade_goods="buffalo"
 	civilization_value=10
 	barbarian_power=0
@@ -30,7 +30,7 @@
 70={ #Kandi'oh-hi'-yu
 	terrain="plains"
 	culture="minnesotan"
-	religion="catholic"
+	religion="lutheran"
 	trade_goods="grain"
 	civilization_value=11
 	barbarian_power=0
@@ -103,7 +103,7 @@
 
 239={ #Long Prairie
 	terrain="plains"
-	culture="northlander"
+	culture="svenskamerikaner"
 	religion="catholic"
 	trade_goods="horses"
 	civilization_value=10
@@ -353,7 +353,7 @@
 1754={ #Morris
 	terrain="plains"
 	culture="minnesotan"
-	religion="catholic"
+	religion="lutheran"
 	trade_goods="fur"
 	civilization_value=9
 	barbarian_power=0
@@ -365,7 +365,7 @@
 
 1755={ #Tin'ta
 	terrain="plains"
-	culture="northlander"
+	culture="norskamerikanere"
 	religion="lutheran"
 	trade_goods="wild_game"
 	civilization_value=4
@@ -750,7 +750,7 @@
 
 7343={ #Detroit Lakes
 	terrain="plains"
-	culture="northlander"
+	culture="norskamerikanere"
 	religion="lakeshore"
 	trade_goods="rice"
 	civilization_value=4
@@ -924,7 +924,7 @@
 8149={ #Litchfield
 	terrain="plains"
 	culture="minnesotan"
-	religion="catholic"
+	religion="lutheran"
 	trade_goods="maize"
 	civilization_value=9
 	barbarian_power=0
@@ -937,7 +937,7 @@
 8150={ #Otsego
 	terrain="plains"
 	culture="minnesotan"
-	religion="catholic"
+	religion="lutheran"
 	trade_goods="beer"
 	civilization_value=20
 	barbarian_power=0
@@ -963,8 +963,8 @@
 
 8151={ #St. Cloud
 	terrain="farmland"
-	culture="minnesotan"
-	religion="catholic"
+	culture="svenskamerikaner"
+	religion="lutheran"
 	trade_goods="maple"
 	civilization_value=13
 	barbarian_power=0
@@ -1065,7 +1065,7 @@
 
 8374={ #Moorhead
 	terrain="farmland"
-	culture="northlander"
+	culture="norskamerikanere"
 	religion="lakeshore"
 	trade_goods="buffalo"
 	civilization_value=9
@@ -1159,7 +1159,7 @@
 
 8647={ #Itasca
 	terrain="plains"
-	culture="northlander"
+	culture="svenskamerikaner"
 	religion="lakeshore"
 	trade_goods="fish"
 	civilization_value=7
@@ -1176,8 +1176,8 @@
 
 8648={ #Alec
 	terrain="farmland"
-	culture="minnesotan"
-	religion="catholic"
+	culture="svenskamerikaner"
+	religion="lutheran"
 	trade_goods="grain"
 	civilization_value=13
 	barbarian_power=0
@@ -1215,7 +1215,7 @@
 
 8649={ #Perham
 	terrain="plains"
-	culture="northlander"
+	culture="svenskamerikaner"
 	religion="lakeshore"
 	trade_goods="grain"
 	civilization_value=4

@@ -1685,8 +1685,8 @@ country = {
 		}
 		STC = { #Saint Cloud
 			government = theocratic_monarchy
-			primary_culture = minnesotan
-			religion = catholic
+			primary_culture = svenskamerikaner
+			religion = lutheran
 			capital = 8151
 
 			technology={
@@ -1702,7 +1702,7 @@ country = {
 		}
 		ALX = { #Alexandria
 			government = tribal_chiefdom
-			primary_culture = minnesotan
+			primary_culture = svenskamerikaner
 			religion =lakeshore
 			capital = 8648
 			family=3
@@ -1765,7 +1765,7 @@ country = {
 		}
 		MOH = { #Moorhead
 			government = tribal_chiefdom
-			primary_culture = northlander
+			primary_culture = norskamerikanere
 			religion = lakeshore
 			capital = 8374
 

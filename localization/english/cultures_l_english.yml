@@ -359,9 +359,9 @@
  ## Nordic ##
  nordic:0 "Nordic"
  bandarikjamenn:0 "Vesturlandabúi" 
- svenskamerikaner:0 "Svensk" 
- norskamerikanere:0 "Norsk" 
- fingelska:0 "Fingelska"
+ svenskamerikaner:0 "Svenskar" 
+ norskamerikanere:0 "Nordmenner" 
+ fingelska:0 "Suomalaiset"
 
  ## Interior Northwestern ##
  interior_northwestern:0 "Interior Northwestern"
